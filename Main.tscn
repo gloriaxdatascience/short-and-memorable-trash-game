@@ -195,8 +195,18 @@ position = Vector2(871, 250)
 trash_type = "plastic"
 trash_versions = 2
 
+[node name="Trash15" parent="." instance=ExtResource("2_cm0pq")]
+z_index = 3
+position = Vector2(898, 250)
+trash_type = "bio_wood"
+
+[node name="Trash16" parent="." instance=ExtResource("2_cm0pq")]
+z_index = 3
+position = Vector2(926, 249)
+trash_type = "bio_wood"
+
 [node name="Trash32" parent="." instance=ExtResource("2_cm0pq")]
-position = Vector2(953, 250)
+position = Vector2(963, 249)
 trash_type = "plastic"
 trash_versions = 2
 
@@ -206,11 +216,11 @@ trash_type = "plastic"
 trash_versions = 2
 
 [node name="Trash34" parent="." instance=ExtResource("2_cm0pq")]
-position = Vector2(1100, 250)
+position = Vector2(1054, 248)
 trash_type = "plastic_metal"
 
 [node name="Trash35" parent="." instance=ExtResource("2_cm0pq")]
-position = Vector2(1129, 250)
+position = Vector2(1080, 248)
 trash_type = "plastic"
 
 [node name="Trash41" parent="." instance=ExtResource("2_cm0pq")]
@@ -259,11 +269,17 @@ number_of_scene = 2
 bin_type = "plastikmull"
 capacity = 5
 
-[node name="TrashBin3" parent="." instance=ExtResource("3_fos0i")]
+[node name="TrashBin3_1" parent="." instance=ExtResource("3_fos0i")]
 position = Vector2(1012, 239)
 number_of_scene = 3
 bin_type = "plastikmull"
 capacity = 5
+
+[node name="TrashBin3_2" parent="." instance=ExtResource("3_fos0i")]
+position = Vector2(1119, 240)
+number_of_scene = 3
+bin_type = "biomull"
+capacity = 2
 
 [node name="TrashBin4" parent="." instance=ExtResource("3_fos0i")]
 position = Vector2(1728, 239)

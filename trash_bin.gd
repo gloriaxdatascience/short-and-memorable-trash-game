@@ -1,6 +1,6 @@
 extends Area2D
 
-signal fill_updated(fill_ratio, number_of_scene)
+signal fill_updated(fill_ratio, number_of_scene, sender: Node)
 
 @export var number_of_scene: int
 @export var bin_type = "default"
@@ -45,7 +45,7 @@ func get_fill_ratio():
 	return clamp(float(current_items) / float(capacity), 0.0, 1.0)
 
 func update_fill_dependents():
-	emit_signal("fill_updated", get_fill_ratio(), number_of_scene)
+	emit_signal("fill_updated", get_fill_ratio(), number_of_scene, self)
 	
 func _on_body_entered(body: Node2D) -> void:
 	if body.name == "Player":
