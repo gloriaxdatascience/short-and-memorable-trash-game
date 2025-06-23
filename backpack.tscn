@@ -1,0 +1,19 @@
+[gd_scene load_steps=4 format=3 uid="uid://dbk5jerlyd0i7"]
+
+[ext_resource type="Script" uid="uid://cit4qswrk0ric" path="res://backpack.gd" id="1_d0miv"]
+[ext_resource type="Texture2D" uid="uid://cgb2mmh0vwu56" path="res://art/images/Quests/BackpackBroken.png" id="2_28tt4"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_uwy55"]
+size = Vector2(32, 32)
+
+[node name="Backpack" type="Area2D"]
+script = ExtResource("1_d0miv")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("2_28tt4")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_uwy55")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
+[connection signal="body_exited" from="." to="." method="_on_body_exited"]

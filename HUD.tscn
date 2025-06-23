@@ -1,0 +1,87 @@
+[gd_scene load_steps=4 format=3 uid="uid://currevs1c176f"]
+
+[ext_resource type="Script" uid="uid://ctcil43y0bffh" path="res://hud.gd" id="1_k5de2"]
+[ext_resource type="Script" uid="uid://bi3ci36pj3acc" path="res://slot.gd" id="2_efote"]
+[ext_resource type="Texture2D" uid="uid://cbul3lvwry3ki" path="res://icons/slot_base.svg" id="3_vow1y"]
+
+[node name="HUD" type="CanvasLayer"]
+script = ExtResource("1_k5de2")
+
+[node name="Slots" type="HBoxContainer" parent="."]
+custom_minimum_size = Vector2(0, 100)
+offset_left = 128.0
+offset_right = 140.0
+offset_bottom = 100.0
+alignment = 1
+
+[node name="Slot1" type="Control" parent="Slots"]
+layout_mode = 2
+script = ExtResource("2_efote")
+
+[node name="BaseTexture" type="TextureRect" parent="Slots/Slot1"]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+texture = ExtResource("3_vow1y")
+expand_mode = 4
+
+[node name="OverlayTexture" type="TextureRect" parent="Slots/Slot1"]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+expand_mode = 4
+stretch_mode = 5
+
+[node name="Slot2" type="Control" parent="Slots"]
+layout_mode = 2
+script = ExtResource("2_efote")
+
+[node name="BaseTexture" type="TextureRect" parent="Slots/Slot2"]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+texture = ExtResource("3_vow1y")
+expand_mode = 4
+
+[node name="OverlayTexture" type="TextureRect" parent="Slots/Slot2"]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+expand_mode = 4
+stretch_mode = 5
+
+[node name="Slot3" type="Control" parent="Slots"]
+layout_mode = 2
+script = ExtResource("2_efote")
+
+[node name="BaseTexture" type="TextureRect" parent="Slots/Slot3"]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+texture = ExtResource("3_vow1y")
+expand_mode = 4
+
+[node name="OverlayTexture" type="TextureRect" parent="Slots/Slot3"]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+expand_mode = 4
+stretch_mode = 5
+
+[node name="Slot4" type="Control" parent="Slots"]
+layout_mode = 2
+script = ExtResource("2_efote")
+
+[node name="BaseTexture" type="TextureRect" parent="Slots/Slot4"]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+texture = ExtResource("3_vow1y")
+expand_mode = 4
+
+[node name="OverlayTexture" type="TextureRect" parent="Slots/Slot4"]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+expand_mode = 4
+stretch_mode = 5
