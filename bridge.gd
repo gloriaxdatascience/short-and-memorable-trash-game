@@ -1,15 +1,20 @@
 extends Area2D
 
 var is_broken
-var trash_bin
+var trash_bin_1
+var trash_bin_2
 var player_node
-var produced_item
+var produced_item_1
+var produced_item_2
+
 var player_in_range := false
  
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
-	trash_bin = get_tree().root.get_node("Main/TrashBin3")
-	produced_item = get_tree().root.get_node("Main/TrashBin3/ProducedItem")
+	trash_bin_1 = get_tree().root.get_node("Main/TrashBin3_1")
+	trash_bin_2 = get_tree().root.get_node("Main/TrashBin3_2")
+	produced_item_1 = get_tree().root.get_node("Main/TrashBin3_1/ProducedItem")
+	produced_item_2 = get_tree().root.get_node("Main/TrashBin3_2/ProducedItem")
 	player_node = get_tree().root.get_node("Main/Player")
 	is_broken = true
 	update_state()
@@ -17,10 +22,16 @@ func _ready() -> void:
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
-	if Input.is_action_just_pressed("drop_an_item") and produced_item != null and player_in_range and trash_bin.is_item_produced and is_broken:
-		is_broken = false
-		produced_item.queue_free()
-		update_state()
+	if Input.is_action_just_pressed("drop_an_item") and player_in_range:
+		if trash_bin_1.is_item_produced and is_broken and produced_item_1 != null:
+			produced_item_1.queue_free()
+		if trash_bin_2.is_item_produced and is_broken and produced_item_2 != null:
+			produced_item_2.queue_free()
+		if trash_bin_1.is_item_produced and trash_bin_2.is_item_produced:
+			is_broken = false
+			update_state()
+
+		
 	
 
 func update_state():

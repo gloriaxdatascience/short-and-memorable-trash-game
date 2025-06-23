@@ -1,5 +1,6 @@
 extends Area2D
 
+@export var number_of_scene: int
 @export var is_broken := true
 var trash_bin
 var player_node

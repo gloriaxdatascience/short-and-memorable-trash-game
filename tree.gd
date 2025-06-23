@@ -1,7 +1,9 @@
 extends Node2D
 
 @export var number_of_scene: int
-var trash_bin
+var trash_bins: Array[Node] = []
+var bin_ratios: Dictionary = {}
+
 var random_number
 
 # Called when the node enters the scene tree for the first time.
@@ -11,8 +13,16 @@ func _ready() -> void:
 	load_texture_by_type()
 	
 	$Sprite_Grass.modulate.a = 0
-	trash_bin = get_tree().root.get_node("Main/TrashBin%d" % number_of_scene)
-	trash_bin.connect("fill_updated", Callable(self, "update_state"))
+	
+	#get_tree().root.get_node("Main/TrashBin%d" % number_of_scene).
+	
+	for child in get_tree().root.get_node("Main").get_children():
+		if child.name.begins_with("TrashBin%d" % number_of_scene):
+			print(child)
+			trash_bins.append(child)
+			child.connect("fill_updated", Callable(self, "update_state"))
+	
+	#trash_bin.connect("fill_updated", Callable(self, "update_state"))
 	
 func load_texture_by_type():
 	var path_base
@@ -29,8 +39,30 @@ func load_texture_by_type():
 	$Sprite_Base.texture = load(path_base)
 	$Sprite_Grass.texture = load(path_grass)
 
-func update_state(ratio, scene):
+#func update_state(ratio, scene):
 	#print(scene)
-	if number_of_scene == scene:
-		$Sprite_Grass.modulate.a = ratio
+	#if number_of_scene == scene:
+		#$Sprite_Grass.modulate.a = ratio
+		
+func update_state(ratio, scene, sender):
+	if scene != number_of_scene:
+		return
+
 	
+	bin_ratios[sender] = ratio
+
+	var total_filled := 0.0
+	var total_capacity := 0.0
+
+	for bin in trash_bins:
+		var filled = bin_ratios.get(bin, 0.0) * bin.capacity
+		total_filled += filled
+		total_capacity += bin.capacity
+
+	var fill_ratio: float
+	if total_capacity > 0:
+		fill_ratio = total_filled / total_capacity
+	else:
+		fill_ratio = 0.0
+
+	$Sprite_Grass.modulate.a = fill_ratio

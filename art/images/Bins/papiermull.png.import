@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bh8g4bg7kgmhi"
-path="res://.godot/imported/papiermull.png-18823cd3740af198876d4f9e15778442.ctex"
+path="res://.godot/imported/Papiermull.png-80ba6eae7663dc0753467b3d4897f485.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://art/images/Bins/papiermull.png"
-dest_files=["res://.godot/imported/papiermull.png-18823cd3740af198876d4f9e15778442.ctex"]
+source_file="res://art/images/Bins/Papiermull.png"
+dest_files=["res://.godot/imported/Papiermull.png-80ba6eae7663dc0753467b3d4897f485.ctex"]
 
 [params]
 
