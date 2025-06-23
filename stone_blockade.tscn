@@ -1,0 +1,17 @@
+[gd_scene load_steps=3 format=3 uid="uid://phtl088yf7d1"]
+
+[ext_resource type="Texture2D" uid="uid://cs218ecd6kgjl" path="res://art/images/StoneBlockade.png" id="1_8cs7v"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_rayhe"]
+size = Vector2(66.5, 70.5)
+
+[node name="StaticBody2D" type="StaticBody2D"]
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(86.75, 80)
+scale = Vector2(1.07031, 0.59375)
+texture = ExtResource("1_8cs7v")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(86.75, 80.75)
+shape = SubResource("RectangleShape2D_rayhe")
