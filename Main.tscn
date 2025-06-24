@@ -1,4 +1,4 @@
-[gd_scene load_steps=22 format=4 uid="uid://dmboqlq6o6mrx"]
+[gd_scene load_steps=36 format=4 uid="uid://dmboqlq6o6mrx"]
 
 [ext_resource type="Texture2D" uid="uid://dkb3fgb85280g" path="res://assets/Backgrounds/SkyWhole.png" id="1_20pc6"]
 [ext_resource type="PackedScene" uid="uid://f3j5d34anajj" path="res://Player.tscn" id="1_r0du0"]
@@ -9,17 +9,89 @@
 [ext_resource type="PackedScene" uid="uid://ccd3a8w7sxgbu" path="res://ladder.tscn" id="6_3dxm6"]
 [ext_resource type="PackedScene" uid="uid://dkyaeyrql1h51" path="res://tree.tscn" id="9_03owx"]
 [ext_resource type="PackedScene" uid="uid://dbk5jerlyd0i7" path="res://backpack.tscn" id="9_20pc6"]
+[ext_resource type="Script" uid="uid://cmr5w52i47qer" path="res://aniStart.gd" id="9_sqvbp"]
 [ext_resource type="PackedScene" uid="uid://cdwpd4jfffpbx" path="res://Rock.tscn" id="10_5vvyt"]
 [ext_resource type="PackedScene" uid="uid://cddu06lsr3f5d" path="res://bicycle.tscn" id="10_c2ibq"]
 [ext_resource type="PackedScene" uid="uid://53sflqgid47a" path="res://bridge.tscn" id="10_c6i3y"]
 [ext_resource type="TileSet" uid="uid://bivuebwgk3hkc" path="res://assets/Ground_Tileset.tres" id="10_wkp8b"]
+[ext_resource type="Texture2D" uid="uid://2qjue0wib33l" path="res://art/images/Tutorial/IntoBin/IntoBin1.png" id="12_hri7i"]
+[ext_resource type="Texture2D" uid="uid://cj6kqspphrsnf" path="res://art/images/Tutorial/IntoBin/IntoBin2.png" id="13_w3rk5"]
+[ext_resource type="Texture2D" uid="uid://cq7vg1ebfkpa6" path="res://art/images/Tutorial/IntoLadder/IntoLadder1.png" id="14_5mvff"]
 [ext_resource type="Texture2D" uid="uid://cug14hsm158xu" path="res://art/images/Houses/Post.png" id="14_5tuhn"]
 [ext_resource type="Texture2D" uid="uid://cy6tooeyivf71" path="res://art/images/Houses/PurpleHouse.png" id="15_2gh4u"]
+[ext_resource type="Texture2D" uid="uid://cy87udm0wgdf" path="res://art/images/Tutorial/IntoLadder/IntoLadder2.png" id="15_oye8v"]
 [ext_resource type="Texture2D" uid="uid://b3u27pqjds6u" path="res://art/images/Houses/GreenHouse.png" id="16_devvj"]
 [ext_resource type="Texture2D" uid="uid://d3rvdqtvff324" path="res://art/images/Houses/BlueHouse.png" id="17_3b0ty"]
 [ext_resource type="Texture2D" uid="uid://c6vf1fqb14ll5" path="res://art/images/Houses/RedHouse.png" id="18_bg4s2"]
 [ext_resource type="Texture2D" uid="uid://dyb15jwth7pck" path="res://art/images/Quests/FlowersDead.png" id="19_hhcpw"]
-[ext_resource type="Texture2D" uid="uid://dhm5bnfxie580" path="res://art/images/Characters/GrandmaHappy.png" id="20_2gh4u"]
+[ext_resource type="Texture2D" uid="uid://bsjwg11ebd51l" path="res://art/images/Tutorial/PickUp/PickUp1.png" id="21_sqvbp"]
+[ext_resource type="Texture2D" uid="uid://doh6udb25watm" path="res://art/images/Tutorial/PickUp/PickUp2.png" id="22_hri7i"]
+[ext_resource type="Texture2D" uid="uid://c17wat371l48p" path="res://art/images/Tutorial/Walk/Walk1.png" id="23_w3rk5"]
+[ext_resource type="Texture2D" uid="uid://d0nhyix71der1" path="res://art/images/Tutorial/Walk/Walk2.png" id="24_5mvff"]
+[ext_resource type="Texture2D" uid="uid://4dm418t0o3b3" path="res://art/images/Tutorial/Walk/Walk3.png" id="25_oye8v"]
+[ext_resource type="Texture2D" uid="uid://dxu48fjejetq5" path="res://art/images/Tutorial/Walk/Walk4.png" id="26_40n85"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_sph85"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("23_w3rk5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_5mvff")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_oye8v")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_40n85")
+}],
+"loop": true,
+"name": &"default",
+"speed": 2.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_gb15f"]
+animations = [{
+"frames": [{
+"duration": 2.0,
+"texture": ExtResource("21_sqvbp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_hri7i")
+}],
+"loop": true,
+"name": &"default",
+"speed": 2.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_5mvff"]
+animations = [{
+"frames": [{
+"duration": 2.0,
+"texture": ExtResource("12_hri7i")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_w3rk5")
+}],
+"loop": true,
+"name": &"default",
+"speed": 2.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_40n85"]
+animations = [{
+"frames": [{
+"duration": 2.0,
+"texture": ExtResource("14_5mvff")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_oye8v")
+}],
+"loop": true,
+"name": &"default",
+"speed": 2.0
+}]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_03owx"]
 size = Vector2(20, 124)
@@ -135,9 +207,31 @@ tile_set = ExtResource("10_wkp8b")
 script = ExtResource("4_5vvyt")
 number_of_scene = 4
 
+[node name="Arrow" type="AnimatedSprite2D" parent="."]
+position = Vector2(-15, 207)
+sprite_frames = SubResource("SpriteFrames_sph85")
+frame_progress = 0.325184
+script = ExtResource("9_sqvbp")
+
+[node name="SignE" type="AnimatedSprite2D" parent="."]
+position = Vector2(71, 242)
+sprite_frames = SubResource("SpriteFrames_gb15f")
+frame_progress = 0.950119
+script = ExtResource("9_sqvbp")
+
+[node name="SignQBin" type="AnimatedSprite2D" parent="."]
+position = Vector2(128, 245)
+sprite_frames = SubResource("SpriteFrames_5mvff")
+script = ExtResource("9_sqvbp")
+
+[node name="SignQLadder" type="AnimatedSprite2D" parent="."]
+position = Vector2(329, 201)
+sprite_frames = SubResource("SpriteFrames_40n85")
+script = ExtResource("9_sqvbp")
+
 [node name="Player" parent="." instance=ExtResource("1_r0du0")]
 z_index = 2
-position = Vector2(136, 237)
+position = Vector2(-16, 240)
 
 [node name="Trash11" parent="." instance=ExtResource("2_cm0pq")]
 z_index = 3
@@ -242,10 +336,10 @@ position = Vector2(1879, 250)
 trash_type = "plastic_metal"
 
 [node name="InteractiveLadder" parent="." instance=ExtResource("6_3dxm6")]
-position = Vector2(370, 193)
+position = Vector2(370, 191)
 
 [node name="Ladder2" parent="." instance=ExtResource("6_3dxm6")]
-position = Vector2(475, 193)
+position = Vector2(475, 191)
 is_broken = false
 
 [node name="Bridge" parent="." instance=ExtResource("10_c6i3y")]
@@ -290,30 +384,30 @@ bin_type = "plastikmull"
 position = Vector2(421, 234)
 
 [node name="BackInvisibleWall" type="StaticBody2D" parent="."]
-position = Vector2(475, 193)
+position = Vector2(475, 191)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="BackInvisibleWall"]
 position = Vector2(-622, 33)
 shape = SubResource("RectangleShape2D_03owx")
 
 [node name="BackInvisibleWall2" type="StaticBody2D" parent="."]
-position = Vector2(4181, 195)
+position = Vector2(4078, 192)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="BackInvisibleWall2"]
 shape = SubResource("RectangleShape2D_03owx")
 
 [node name="BackInvisibleWall3" type="StaticBody2D" parent="."]
-position = Vector2(4181, 195)
+position = Vector2(4078, 192)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="BackInvisibleWall3"]
-position = Vector2(-3668, -131)
+position = Vector2(-3557, -125)
 shape = SubResource("RectangleShape2D_03owx")
 
 [node name="BackInvisibleWall4" type="StaticBody2D" parent="."]
-position = Vector2(4181, 195)
+position = Vector2(4078, 192)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="BackInvisibleWall4"]
-position = Vector2(-3864, -130)
+position = Vector2(-3768, -125)
 shape = SubResource("RectangleShape2D_03owx")
 
 [node name="HUD" parent="." instance=ExtResource("5_fos0i")]
@@ -339,9 +433,5 @@ position = Vector2(3014, 160)
 texture = ExtResource("18_bg4s2")
 
 [node name="FlowersDead" type="Sprite2D" parent="."]
-position = Vector2(2440, 251)
+position = Vector2(2428, 250)
 texture = ExtResource("19_hhcpw")
-
-[node name="GrandmaHappy" type="Sprite2D" parent="."]
-position = Vector2(-271, 225)
-texture = ExtResource("20_2gh4u")
