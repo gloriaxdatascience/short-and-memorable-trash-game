@@ -3,6 +3,7 @@ extends Node2D
 @export var number_of_scene: int
 var trash_bins: Array[Node] = []
 var bin_ratios: Dictionary = {}
+var total_capacity := 0
 
 var random_number
 
@@ -18,9 +19,9 @@ func _ready() -> void:
 	
 	for child in get_tree().root.get_node("Main").get_children():
 		if child.name.begins_with("TrashBin%d" % number_of_scene):
-			print(child)
 			trash_bins.append(child)
 			child.connect("fill_updated", Callable(self, "update_state"))
+			total_capacity += child.capacity
 	
 	#trash_bin.connect("fill_updated", Callable(self, "update_state"))
 	
@@ -48,16 +49,14 @@ func update_state(ratio, scene, sender):
 	if scene != number_of_scene:
 		return
 
-	
 	bin_ratios[sender] = ratio
 
 	var total_filled := 0.0
-	var total_capacity := 0.0
 
 	for bin in trash_bins:
 		var filled = bin_ratios.get(bin, 0.0) * bin.capacity
 		total_filled += filled
-		total_capacity += bin.capacity
+		
 
 	var fill_ratio: float
 	if total_capacity > 0:
