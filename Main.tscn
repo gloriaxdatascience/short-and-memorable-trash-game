@@ -30,6 +30,7 @@
 [ext_resource type="Texture2D" uid="uid://d0nhyix71der1" path="res://art/images/Tutorial/Walk/Walk2.png" id="24_5mvff"]
 [ext_resource type="Texture2D" uid="uid://4dm418t0o3b3" path="res://art/images/Tutorial/Walk/Walk3.png" id="25_oye8v"]
 [ext_resource type="Texture2D" uid="uid://dxu48fjejetq5" path="res://art/images/Tutorial/Walk/Walk4.png" id="26_40n85"]
+[ext_resource type="Texture2D" uid="uid://dhm5bnfxie580" path="res://assets/Characters/GrandmaHappy.png" id="20_2gh4u"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_sph85"]
 animations = [{
@@ -92,8 +93,6 @@ animations = [{
 "name": &"default",
 "speed": 2.0
 }]
-
-[ext_resource type="Texture2D" uid="uid://dhm5bnfxie580" path="res://assets/Characters/GrandmaHappy.png" id="20_2gh4u"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_03owx"]
 size = Vector2(20, 124)
