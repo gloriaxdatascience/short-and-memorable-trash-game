@@ -4,6 +4,7 @@ extends TileMapLayer
 #var trash_bin
 var trash_bins: Array[Node] = []
 var bin_ratios: Dictionary = {}
+var total_capacity := 0.0
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
@@ -15,6 +16,7 @@ func _ready() -> void:
 		if child.name.begins_with("TrashBin%d" % number_of_scene):
 			trash_bins.append(child)
 			child.connect("fill_updated", Callable(self, "update_state"))
+			total_capacity += child.capacity
 
 #func update_state(ratio, scene):
 	#if number_of_scene == scene:
@@ -28,19 +30,17 @@ func update_state(ratio, scene, sender):
 	bin_ratios[sender] = ratio
 
 	var total_filled := 0.0
-	var total_capacity := 0.0
+	
 
 	for bin in trash_bins:
 		var filled = bin_ratios.get(bin, 0.0) * bin.capacity
 		total_filled += filled
-		total_capacity += bin.capacity
+		
 
 	var fill_ratio: float
 	if total_capacity > 0:
 		fill_ratio = total_filled / total_capacity
 	else:
 		fill_ratio = 0.0
-		
-	print(ratio)
 
 	modulate.a = 1 - fill_ratio

@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://f4ab6f3lst1a" path="res://player.gd" id="1_kpjcp"]
 [ext_resource type="Texture2D" uid="uid://byqhqrxlq88i0" path="res://art/images/Characters/BikeIdle/BikeRideIdle.png" id="2_1jgrc"]
 [ext_resource type="Texture2D" uid="uid://cb3x560dgsakb" path="res://art/images/Characters/BikeRide/BikeRide1.png" id="3_7wy67"]
+[ext_resource type="Texture2D" uid="uid://dfh2d5rwclj6h" path="res://assets/Characters/BikeRideIdle.png" id="2_i3pqv"]
 [ext_resource type="Script" uid="uid://b7u8oyw5g1o7i" path="res://camera_2d.gd" id="3_kne1u"]
 [ext_resource type="Texture2D" uid="uid://c161n7ry3g5ym" path="res://art/images/Characters/BikeRide/BikeRide2.png" id="4_q26ax"]
 [ext_resource type="Texture2D" uid="uid://du12g7vh0tks5" path="res://art/images/Characters/BikeRide/BikeRide3.png" id="5_p01ps"]

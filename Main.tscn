@@ -93,6 +93,8 @@ animations = [{
 "speed": 2.0
 }]
 
+[ext_resource type="Texture2D" uid="uid://dhm5bnfxie580" path="res://assets/Characters/GrandmaHappy.png" id="20_2gh4u"]
+
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_03owx"]
 size = Vector2(20, 124)
 
@@ -310,11 +312,11 @@ trash_type = "plastic"
 trash_versions = 2
 
 [node name="Trash34" parent="." instance=ExtResource("2_cm0pq")]
-position = Vector2(1054, 248)
+position = Vector2(997, 248)
 trash_type = "plastic_metal"
 
 [node name="Trash35" parent="." instance=ExtResource("2_cm0pq")]
-position = Vector2(1080, 248)
+position = Vector2(1028, 248)
 trash_type = "plastic"
 
 [node name="Trash41" parent="." instance=ExtResource("2_cm0pq")]
@@ -364,7 +366,7 @@ bin_type = "plastikmull"
 capacity = 5
 
 [node name="TrashBin3_1" parent="." instance=ExtResource("3_fos0i")]
-position = Vector2(1012, 239)
+position = Vector2(1067, 240)
 number_of_scene = 3
 bin_type = "plastikmull"
 capacity = 5

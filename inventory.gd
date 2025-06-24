@@ -42,8 +42,8 @@ func drop_item():
 		emit_signal("inventory_updated")
 			
 #put one item	
-func put_items_in_trash():
-	if items.size() > 0 and trash_bin != null:
+func put_items_in_trash(bin):
+	if items.size() > 0 and bin == trash_bin:
 		var trash_node = items.back()
 		if trash_node.trash_type.substr(0, 3) == trash_bin.bin_type.substr(0, 3):
 			trash_bin.current_items += 1

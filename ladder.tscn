@@ -1,7 +1,7 @@
 [gd_scene load_steps=4 format=3 uid="uid://ccd3a8w7sxgbu"]
 
 [ext_resource type="Script" uid="uid://b2uectvlic4df" path="res://ladder.gd" id="1_lqhsa"]
-[ext_resource type="Texture2D" uid="uid://bkbj02q4e6r2l" path="res://art/images/Quests/BrokenLadder.png" id="2_lqhsa"]
+[ext_resource type="Texture2D" uid="uid://bkbj02q4e6r2l" path="res://assets/Quests/BrokenLadder.png" id="2_lqhsa"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_lqhsa"]
 size = Vector2(28.5, 144)
