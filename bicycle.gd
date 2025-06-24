@@ -21,7 +21,15 @@ func _process(delta: float) -> void:
 		is_broken = false
 		produced_item.queue_free()
 		update_state()
-	
+		
+	# Player can mount bike after it is fixed and is in range
+	if not is_broken and player_in_range and Input.is_action_just_pressed("mount_bike"):
+		player_node.bike_node = self # Store reference to the bike 
+		player_node.enter_bike()
+		hide() # Hide the bike
+
+
+
 
 func update_state():
 	if not is_broken:
