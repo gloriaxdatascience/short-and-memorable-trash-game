@@ -24,7 +24,7 @@ func _ready() -> void:
 	
 func _process(delta: float) -> void:
 	if Input.is_action_just_pressed("drop_an_item") and player_in_range:
-		Inventory.put_items_in_trash()
+		Inventory.put_items_in_trash(self)
 		if get_fill_ratio() == 1:
 			$CollisionShape2D.set_deferred("disabled", true)
 			produced_item.visible = true

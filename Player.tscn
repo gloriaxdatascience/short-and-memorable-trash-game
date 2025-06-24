@@ -1,7 +1,7 @@
 [gd_scene load_steps=6 format=3 uid="uid://f3j5d34anajj"]
 
 [ext_resource type="Script" uid="uid://f4ab6f3lst1a" path="res://player.gd" id="1_kpjcp"]
-[ext_resource type="Texture2D" uid="uid://dfh2d5rwclj6h" path="res://art/images/Characters/BikeRideIdle.png" id="2_i3pqv"]
+[ext_resource type="Texture2D" uid="uid://dfh2d5rwclj6h" path="res://assets/Characters/BikeRideIdle.png" id="2_i3pqv"]
 [ext_resource type="Script" uid="uid://b7u8oyw5g1o7i" path="res://camera_2d.gd" id="3_kne1u"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_xhfnw"]

@@ -22,10 +22,10 @@ func _ready() -> void:
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
-	if Input.is_action_just_pressed("drop_an_item") and player_in_range:
-		if trash_bin_1.is_item_produced and is_broken and produced_item_1 != null:
+	if Input.is_action_just_pressed("drop_an_item") and player_in_range and is_broken:
+		if trash_bin_1.is_item_produced and produced_item_1 != null:
 			produced_item_1.queue_free()
-		if trash_bin_2.is_item_produced and is_broken and produced_item_2 != null:
+		if trash_bin_2.is_item_produced and produced_item_2 != null:
 			produced_item_2.queue_free()
 		if trash_bin_1.is_item_produced and trash_bin_2.is_item_produced:
 			is_broken = false

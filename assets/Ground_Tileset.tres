@@ -1,6 +1,6 @@
 [gd_resource type="TileSet" load_steps=5 format=3 uid="uid://bivuebwgk3hkc"]
 
-[ext_resource type="Texture2D" uid="uid://10g7n7wwi7mm" path="res://art/images/Road/Sign.png" id="1_1k7we"]
+[ext_resource type="Texture2D" uid="uid://10g7n7wwi7mm" path="res://assets/Road/Sign.png" id="1_1k7we"]
 [ext_resource type="Texture2D" uid="uid://cnykfcqaf5euy" path="res://assets/flooring_tiles.png" id="2_fa301"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_uk4lm"]

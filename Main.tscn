@@ -13,13 +13,13 @@
 [ext_resource type="PackedScene" uid="uid://cddu06lsr3f5d" path="res://bicycle.tscn" id="10_c2ibq"]
 [ext_resource type="PackedScene" uid="uid://53sflqgid47a" path="res://bridge.tscn" id="10_c6i3y"]
 [ext_resource type="TileSet" uid="uid://bivuebwgk3hkc" path="res://assets/Ground_Tileset.tres" id="10_wkp8b"]
-[ext_resource type="Texture2D" uid="uid://cug14hsm158xu" path="res://art/images/Houses/Post.png" id="14_5tuhn"]
-[ext_resource type="Texture2D" uid="uid://cy6tooeyivf71" path="res://art/images/Houses/PurpleHouse.png" id="15_2gh4u"]
-[ext_resource type="Texture2D" uid="uid://b3u27pqjds6u" path="res://art/images/Houses/GreenHouse.png" id="16_devvj"]
-[ext_resource type="Texture2D" uid="uid://d3rvdqtvff324" path="res://art/images/Houses/BlueHouse.png" id="17_3b0ty"]
-[ext_resource type="Texture2D" uid="uid://c6vf1fqb14ll5" path="res://art/images/Houses/RedHouse.png" id="18_bg4s2"]
-[ext_resource type="Texture2D" uid="uid://dyb15jwth7pck" path="res://art/images/Quests/FlowersDead.png" id="19_hhcpw"]
-[ext_resource type="Texture2D" uid="uid://dhm5bnfxie580" path="res://art/images/Characters/GrandmaHappy.png" id="20_2gh4u"]
+[ext_resource type="Texture2D" uid="uid://cug14hsm158xu" path="res://assets/Houses/Post.png" id="14_5tuhn"]
+[ext_resource type="Texture2D" uid="uid://cy6tooeyivf71" path="res://assets/Houses/PurpleHouse.png" id="15_2gh4u"]
+[ext_resource type="Texture2D" uid="uid://b3u27pqjds6u" path="res://assets/Houses/GreenHouse.png" id="16_devvj"]
+[ext_resource type="Texture2D" uid="uid://d3rvdqtvff324" path="res://assets/Houses/BlueHouse.png" id="17_3b0ty"]
+[ext_resource type="Texture2D" uid="uid://c6vf1fqb14ll5" path="res://assets/Houses/RedHouse.png" id="18_bg4s2"]
+[ext_resource type="Texture2D" uid="uid://dyb15jwth7pck" path="res://assets/Quests/FlowersDead.png" id="19_hhcpw"]
+[ext_resource type="Texture2D" uid="uid://dhm5bnfxie580" path="res://assets/Characters/GrandmaHappy.png" id="20_2gh4u"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_03owx"]
 size = Vector2(20, 124)
@@ -216,11 +216,11 @@ trash_type = "plastic"
 trash_versions = 2
 
 [node name="Trash34" parent="." instance=ExtResource("2_cm0pq")]
-position = Vector2(1054, 248)
+position = Vector2(997, 248)
 trash_type = "plastic_metal"
 
 [node name="Trash35" parent="." instance=ExtResource("2_cm0pq")]
-position = Vector2(1080, 248)
+position = Vector2(1028, 248)
 trash_type = "plastic"
 
 [node name="Trash41" parent="." instance=ExtResource("2_cm0pq")]
@@ -270,7 +270,7 @@ bin_type = "plastikmull"
 capacity = 5
 
 [node name="TrashBin3_1" parent="." instance=ExtResource("3_fos0i")]
-position = Vector2(1012, 239)
+position = Vector2(1067, 240)
 number_of_scene = 3
 bin_type = "plastikmull"
 capacity = 5

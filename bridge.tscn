@@ -1,6 +1,6 @@
 [gd_scene load_steps=6 format=3 uid="uid://53sflqgid47a"]
 
-[ext_resource type="Texture2D" uid="uid://c20vvelmqkips" path="res://art/images/Quests/BridgeBroken.png" id="1_an2wo"]
+[ext_resource type="Texture2D" uid="uid://c20vvelmqkips" path="res://assets/Quests/BridgeBroken.png" id="1_an2wo"]
 [ext_resource type="Script" uid="uid://0v6188t2gf7d" path="res://bridge.gd" id="1_jvmcf"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_jvmcf"]
