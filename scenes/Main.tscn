@@ -1,6 +1,8 @@
-[gd_scene load_steps=35 format=4 uid="uid://dmboqlq6o6mrx"]
+[gd_scene load_steps=36 format=4 uid="uid://dmboqlq6o6mrx"]
 
 [ext_resource type="Texture2D" uid="uid://dkb3fgb85280g" path="res://art/images/Backgrounds/SkyWhole.png" id="1_2ofn6"]
+[ext_resource type="PackedScene" uid="uid://cafeq4r8n12e0" path="res://scenes/main_menu_overlay.tscn" id="1_e2s0e"]
+[ext_resource type="PackedScene" uid="uid://cpw2v7qpi7f7f" path="res://scenes/credit_scene_overlay.tscn" id="2_gsxep"]
 [ext_resource type="PackedScene" uid="uid://dkyaeyrql1h51" path="res://scenes/tree.tscn" id="2_xa025"]
 [ext_resource type="TileSet" uid="uid://c8iy0yl0qsi1x" path="res://resources/Ground_Tileset.tres" id="3_36rkl"]
 [ext_resource type="Script" uid="uid://co7xt684lrqeq" path="res://scripts/dead_layer.gd" id="4_fs0b5"]
@@ -8,7 +10,6 @@
 [ext_resource type="Texture2D" uid="uid://d0nhyix71der1" path="res://art/images/Tutorial/Walk/Walk2.png" id="6_e2s0e"]
 [ext_resource type="Texture2D" uid="uid://4dm418t0o3b3" path="res://art/images/Tutorial/Walk/Walk3.png" id="7_gsxep"]
 [ext_resource type="Texture2D" uid="uid://dxu48fjejetq5" path="res://art/images/Tutorial/Walk/Walk4.png" id="8_v0vrg"]
-[ext_resource type="Script" uid="uid://cmr5w52i47qer" path="res://scripts/aniStart.gd" id="9_dg70y"]
 [ext_resource type="Texture2D" uid="uid://bsjwg11ebd51l" path="res://art/images/Tutorial/PickUp/PickUp1.png" id="10_pnhog"]
 [ext_resource type="Texture2D" uid="uid://doh6udb25watm" path="res://art/images/Tutorial/PickUp/PickUp2.png" id="11_2c4at"]
 [ext_resource type="Texture2D" uid="uid://2qjue0wib33l" path="res://art/images/Tutorial/IntoBin/IntoBin1.png" id="12_g6wdg"]
@@ -20,7 +21,7 @@
 [ext_resource type="PackedScene" uid="uid://ok7ev7k11qcj" path="res://scenes/Trash.tscn" id="17_8cp6k"]
 [ext_resource type="Texture2D" uid="uid://eo35131gtqy8" path="res://art/images/Tutorial/OnBike/OnBike1.png" id="17_ma7h6"]
 [ext_resource type="PackedScene" uid="uid://ccd3a8w7sxgbu" path="res://scenes/ladder.tscn" id="18_8b871"]
-[ext_resource type="Script" uid="uid://cmr5w52i47qer" path="res://scripts/anistart.gd" id="18_ma7h6"]
+[ext_resource type="Script" uid="uid://cmr5w52i47qer" path="res://scripts/aniStart.gd" id="18_ma7h6"]
 [ext_resource type="PackedScene" uid="uid://53sflqgid47a" path="res://scenes/bridge.tscn" id="19_pdwbg"]
 [ext_resource type="PackedScene" uid="uid://dbk5jerlyd0i7" path="res://scenes/backpack.tscn" id="20_5grtr"]
 [ext_resource type="PackedScene" uid="uid://cddu06lsr3f5d" path="res://scenes/bicycle.tscn" id="21_vua0o"]
@@ -109,6 +110,13 @@ animations = [{
 size = Vector2(20, 124)
 
 [node name="Main" type="Node2D"]
+
+[node name="MainMenu" parent="." instance=ExtResource("1_e2s0e")]
+layer = 2
+
+[node name="CreditsScene" parent="." instance=ExtResource("2_gsxep")]
+layer = 2
+visible = false
 
 [node name="SkyWhole" type="Sprite2D" parent="."]
 position = Vector2(1889, 144)
@@ -223,23 +231,23 @@ number_of_scene = 4
 position = Vector2(-15, 207)
 sprite_frames = SubResource("SpriteFrames_sph85")
 frame_progress = 0.325184
-script = ExtResource("9_dg70y")
+script = ExtResource("18_ma7h6")
 
 [node name="SignE" type="AnimatedSprite2D" parent="."]
 position = Vector2(71, 242)
 sprite_frames = SubResource("SpriteFrames_gb15f")
 frame_progress = 0.950119
-script = ExtResource("9_dg70y")
+script = ExtResource("18_ma7h6")
 
 [node name="SignQBin" type="AnimatedSprite2D" parent="."]
 position = Vector2(128, 245)
 sprite_frames = SubResource("SpriteFrames_5mvff")
-script = ExtResource("9_dg70y")
+script = ExtResource("18_ma7h6")
 
 [node name="SignQLadder" type="AnimatedSprite2D" parent="."]
 position = Vector2(329, 201)
 sprite_frames = SubResource("SpriteFrames_40n85")
-script = ExtResource("9_dg70y")
+script = ExtResource("18_ma7h6")
 
 [node name="SignFBike" type="AnimatedSprite2D" parent="."]
 position = Vector2(1807, 245)

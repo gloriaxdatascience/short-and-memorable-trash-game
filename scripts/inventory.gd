@@ -5,7 +5,7 @@ signal inventory_updated
 var main_scene
 var player_node
 var trash_bin = null
-
+var game_is_paused = true
 
 @export var max_items := 1
 

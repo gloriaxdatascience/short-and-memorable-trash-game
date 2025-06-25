@@ -1,0 +1,147 @@
+[gd_scene load_steps=19 format=3 uid="uid://cafeq4r8n12e0"]
+
+[ext_resource type="Script" uid="uid://c3483x4d0exar" path="res://scenes/main_menu_overlay.gd" id="1_3srt1"]
+[ext_resource type="PackedScene" uid="uid://q846t5kryegk" path="res://scenes/main_menu.tscn" id="1_67bb8"]
+[ext_resource type="Texture2D" uid="uid://jlievxhp6uuj" path="res://art/images/FullScreenPlans/Menu.png" id="2_3srt1"]
+[ext_resource type="Texture2D" uid="uid://d3043l7ve30v5" path="res://art/images/Buttons/Exit.png" id="3_ygs7e"]
+[ext_resource type="Texture2D" uid="uid://b5en7wgdor0e" path="res://art/images/Buttons/Play.png" id="4_p81qt"]
+[ext_resource type="Texture2D" uid="uid://boi2q21ftgl5j" path="res://art/images/Buttons/Credits.png" id="5_igxeb"]
+[ext_resource type="FontFile" uid="uid://b72yddqwituse" path="res://resources/GrapeSoda.ttf" id="6_6u1wc"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_at1tk"]
+texture = ExtResource("2_3srt1")
+modulate_color = Color(0.537011, 0.537011, 0.537011, 1)
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_vf0jb"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_200pv"]
+texture = ExtResource("3_ygs7e")
+modulate_color = Color(0.780392, 0.780392, 0.780392, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_0lqdl"]
+texture = ExtResource("3_ygs7e")
+modulate_color = Color(0.623529, 0.623529, 0.623529, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_e7fud"]
+texture = ExtResource("3_ygs7e")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_ly4ow"]
+texture = ExtResource("4_p81qt")
+modulate_color = Color(0.780392, 0.780392, 0.780392, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_euecg"]
+texture = ExtResource("4_p81qt")
+modulate_color = Color(0.623529, 0.623529, 0.623529, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_qbsaa"]
+texture = ExtResource("4_p81qt")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_bkj3i"]
+texture = ExtResource("5_igxeb")
+modulate_color = Color(0.781407, 0.781407, 0.781407, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_p1nxj"]
+texture = ExtResource("5_igxeb")
+modulate_color = Color(0.62356, 0.62356, 0.62356, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_ofxam"]
+texture = ExtResource("5_igxeb")
+
+[node name="CanvasLayer" type="CanvasLayer"]
+script = ExtResource("1_3srt1")
+
+[node name="MainMenu" parent="." instance=ExtResource("1_67bb8")]
+script = null
+
+[node name="Panel2" type="Panel" parent="MainMenu"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_at1tk")
+
+[node name="VBoxContainer2" type="BoxContainer" parent="MainMenu"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -79.0
+offset_top = -38.0
+offset_right = 371.0
+offset_bottom = 44.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.349639, 0.476622)
+theme_override_constants/separation = 45
+
+[node name="Button3" type="Button" parent="MainMenu/VBoxContainer2"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_focus_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 30
+theme_override_styles/focus = SubResource("StyleBoxEmpty_vf0jb")
+theme_override_styles/hover = SubResource("StyleBoxTexture_200pv")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_0lqdl")
+theme_override_styles/normal = SubResource("StyleBoxTexture_e7fud")
+text = "               "
+
+[node name="Button2" type="Button" parent="MainMenu/VBoxContainer2"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_focus_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 30
+theme_override_styles/focus = SubResource("StyleBoxEmpty_vf0jb")
+theme_override_styles/hover = SubResource("StyleBoxTexture_ly4ow")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_euecg")
+theme_override_styles/normal = SubResource("StyleBoxTexture_qbsaa")
+text = "               "
+
+[node name="Button" type="Button" parent="MainMenu/VBoxContainer2"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_focus_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 30
+theme_override_styles/focus = SubResource("StyleBoxEmpty_vf0jb")
+theme_override_styles/hover = SubResource("StyleBoxTexture_bkj3i")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_p1nxj")
+theme_override_styles/normal = SubResource("StyleBoxTexture_ofxam")
+text = "               "
+
+[node name="Label2" type="Label" parent="MainMenu"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -204.0
+offset_top = -125.0
+offset_right = 416.0
+offset_bottom = 3.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.675775, 0.625158)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_constants/shadow_offset_y = 9
+theme_override_fonts/font = ExtResource("6_6u1wc")
+theme_override_font_sizes/font_size = 85
+text = "Letter to a friend"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[connection signal="pressed" from="MainMenu/VBoxContainer2/Button3" to="." method="_on_button_3_pressed"]
+[connection signal="pressed" from="MainMenu/VBoxContainer2/Button2" to="." method="_on_button_2_pressed"]
+[connection signal="pressed" from="MainMenu/VBoxContainer2/Button" to="." method="_on_button_pressed"]
