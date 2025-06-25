@@ -1,4 +1,4 @@
-[gd_scene load_steps=31 format=4 uid="uid://dmboqlq6o6mrx"]
+[gd_scene load_steps=35 format=4 uid="uid://dmboqlq6o6mrx"]
 
 [ext_resource type="Texture2D" uid="uid://dkb3fgb85280g" path="res://art/images/Backgrounds/SkyWhole.png" id="1_2ofn6"]
 [ext_resource type="PackedScene" uid="uid://dkyaeyrql1h51" path="res://scenes/tree.tscn" id="2_xa025"]
@@ -16,8 +16,11 @@
 [ext_resource type="Texture2D" uid="uid://cq7vg1ebfkpa6" path="res://art/images/Tutorial/IntoLadder/IntoLadder1.png" id="14_kxyth"]
 [ext_resource type="Texture2D" uid="uid://cy87udm0wgdf" path="res://art/images/Tutorial/IntoLadder/IntoLadder2.png" id="15_cobve"]
 [ext_resource type="PackedScene" uid="uid://f3j5d34anajj" path="res://scenes/Player.tscn" id="16_cmqll"]
+[ext_resource type="Texture2D" uid="uid://c4dkliu7urcga" path="res://art/images/Tutorial/OnBike/OnBike2.png" id="16_fs0b5"]
 [ext_resource type="PackedScene" uid="uid://ok7ev7k11qcj" path="res://scenes/Trash.tscn" id="17_8cp6k"]
+[ext_resource type="Texture2D" uid="uid://eo35131gtqy8" path="res://art/images/Tutorial/OnBike/OnBike1.png" id="17_ma7h6"]
 [ext_resource type="PackedScene" uid="uid://ccd3a8w7sxgbu" path="res://scenes/ladder.tscn" id="18_8b871"]
+[ext_resource type="Script" uid="uid://cmr5w52i47qer" path="res://scripts/anistart.gd" id="18_ma7h6"]
 [ext_resource type="PackedScene" uid="uid://53sflqgid47a" path="res://scenes/bridge.tscn" id="19_pdwbg"]
 [ext_resource type="PackedScene" uid="uid://dbk5jerlyd0i7" path="res://scenes/backpack.tscn" id="20_5grtr"]
 [ext_resource type="PackedScene" uid="uid://cddu06lsr3f5d" path="res://scenes/bicycle.tscn" id="21_vua0o"]
@@ -86,6 +89,20 @@ animations = [{
 "loop": true,
 "name": &"default",
 "speed": 2.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_e2s0e"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("16_fs0b5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_ma7h6")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
 }]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_03owx"]
@@ -223,6 +240,11 @@ script = ExtResource("9_dg70y")
 position = Vector2(329, 201)
 sprite_frames = SubResource("SpriteFrames_40n85")
 script = ExtResource("9_dg70y")
+
+[node name="SignFBike" type="AnimatedSprite2D" parent="."]
+position = Vector2(1807, 245)
+sprite_frames = SubResource("SpriteFrames_e2s0e")
+script = ExtResource("18_ma7h6")
 
 [node name="Player" parent="." instance=ExtResource("16_cmqll")]
 z_index = 2
