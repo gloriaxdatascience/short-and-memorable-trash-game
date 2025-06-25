@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cmj0mf0h4u22k"
-path="res://.godot/imported/Ladder.png-330519623f7f5d86e8000d2968fa887a.ctex"
+uid="uid://0fpm2ejp1iup"
+path="res://.godot/imported/ProducedItem4.png-24c75bd983dad13122ef73c87a9cb485.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://art/images/ProducedItems/Ladder.png"
-dest_files=["res://.godot/imported/Ladder.png-330519623f7f5d86e8000d2968fa887a.ctex"]
+source_file="res://art/images/ProducedItems/ProducedItem4.png"
+dest_files=["res://.godot/imported/ProducedItem4.png-24c75bd983dad13122ef73c87a9cb485.ctex"]
 
 [params]
 

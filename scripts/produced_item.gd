@@ -10,6 +10,5 @@ func _ready() -> void:
 	load_texture_by_type()
 
 func load_texture_by_type():
-	var path = "res://art/images/ProducedItems/Item%d.svg" % number_of_scene
-	#var path = "res://assets/trash/bio_other2.png"
+	var path = "res://art/images/ProducedItems/ProducedItem%d.png" % number_of_scene
 	sprite.texture = load(path)

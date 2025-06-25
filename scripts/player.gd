@@ -43,7 +43,7 @@ func _physics_process(delta: float) -> void:
 	if not is_on_floor():
 		velocity += get_gravity() * delta
 	# Handle jump.
-	if Input.is_action_just_pressed("ui_accept") and is_on_floor() and not on_bike:
+	if Input.is_action_just_pressed("ui_accept") and is_on_floor():
 		velocity.y = JUMP_VELOCITY
 	
 	if ladder != null:
@@ -62,7 +62,7 @@ func _physics_process(delta: float) -> void:
 	# Get the input direction and handle the movement/deceleration.
 	# As good practice, you should replace UI actions with custom gameplay actions.
 	
-	if on_bike and Input.is_action_just_pressed("exit_bike") and can_get_off_bike:
+	if on_bike and Input.is_action_just_pressed("exit_bike") and can_get_off_bike and is_on_floor():
 		exit_bike()
 	if Input.is_action_just_released("mount_bike"):
 		can_get_off_bike = true

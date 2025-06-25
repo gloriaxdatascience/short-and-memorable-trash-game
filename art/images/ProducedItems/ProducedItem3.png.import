@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://0fpm2ejp1iup"
-path="res://.godot/imported/Wheel.png-2694c2a42d94706f247be17ea1c558e4.ctex"
+uid="uid://ccvbintu365b2"
+path="res://.godot/imported/ProducedItem3.png-37c62c39d6009992677da7682a186b1b.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://art/images/ProducedItems/Wheel.png"
-dest_files=["res://.godot/imported/Wheel.png-2694c2a42d94706f247be17ea1c558e4.ctex"]
+source_file="res://art/images/ProducedItems/ProducedItem3.png"
+dest_files=["res://.godot/imported/ProducedItem3.png-37c62c39d6009992677da7682a186b1b.ctex"]
 
 [params]
 
