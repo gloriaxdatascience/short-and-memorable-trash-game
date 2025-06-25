@@ -17,7 +17,7 @@
 [ext_resource type="Texture2D" uid="uid://cq7vg1ebfkpa6" path="res://art/images/Tutorial/IntoLadder/IntoLadder1.png" id="14_kxyth"]
 [ext_resource type="Texture2D" uid="uid://cy87udm0wgdf" path="res://art/images/Tutorial/IntoLadder/IntoLadder2.png" id="15_cobve"]
 [ext_resource type="PackedScene" uid="uid://f3j5d34anajj" path="res://scenes/Player.tscn" id="16_cmqll"]
-[ext_resource type="Texture2D" uid="uid://c4dkliu7urcga" path="res://art/images/Tutorial/OnBike/OnBike2.png" id="16_fs0b5"]
+[ext_resource type="Texture2D" uid="uid://cmxasfnbppkcw" path="res://art/images/Tutorial/OnBike/OnBike2.png" id="16_fs0b5"]
 [ext_resource type="PackedScene" uid="uid://ok7ev7k11qcj" path="res://scenes/Trash.tscn" id="17_8cp6k"]
 [ext_resource type="Texture2D" uid="uid://eo35131gtqy8" path="res://art/images/Tutorial/OnBike/OnBike1.png" id="17_ma7h6"]
 [ext_resource type="PackedScene" uid="uid://ccd3a8w7sxgbu" path="res://scenes/ladder.tscn" id="18_8b871"]

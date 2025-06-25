@@ -49,15 +49,15 @@ func put_items_in_trash(bin):
 		trash_bin.current_items += 1
 		trash_bin.items.append(trash_node)
 		items.erase(trash_node)
+		trash_node.is_carried = false
+		player_node.remove_child(trash_node)
 		if trash_node.trash_type.substr(0, 3) == trash_bin.bin_type.substr(0, 3):
-			trash_bin.update_fill_dependents()
 			#trash_node.queue_free()
 			emit_signal("inventory_updated")
 		else:
 			trash_bin.empty_out()
 			print(trash_bin.items)
-		trash_node.is_carried = false
-		player_node.remove_child(trash_node)
+		trash_bin.update_fill_dependents()
 			
 func set_trash_bin(bin: Area2D):
 	trash_bin = bin
