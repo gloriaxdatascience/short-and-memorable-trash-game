@@ -1,0 +1,179 @@
+[gd_scene load_steps=11 format=3 uid="uid://cpw2v7qpi7f7f"]
+
+[ext_resource type="PackedScene" uid="uid://b3de8nvhd7nif" path="res://scenes/credits_scene.tscn" id="1_2owl7"]
+[ext_resource type="Script" uid="uid://6gtkbovnr5jd" path="res://scenes/credit_scene_overlay.gd" id="1_n88i8"]
+[ext_resource type="Texture2D" uid="uid://jlievxhp6uuj" path="res://art/images/FullScreenPlans/Menu.png" id="2_n88i8"]
+[ext_resource type="FontFile" uid="uid://b72yddqwituse" path="res://resources/GrapeSoda.ttf" id="3_58eob"]
+[ext_resource type="Texture2D" uid="uid://d3043l7ve30v5" path="res://art/images/Buttons/Exit.png" id="4_j5dqs"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_2ib3n"]
+texture = ExtResource("2_n88i8")
+modulate_color = Color(0.537255, 0.537255, 0.537255, 1)
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_td31k"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_12h36"]
+texture = ExtResource("4_j5dqs")
+modulate_color = Color(0.780392, 0.780392, 0.780392, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_aj1mk"]
+texture = ExtResource("4_j5dqs")
+modulate_color = Color(0.623529, 0.623529, 0.623529, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_idlon"]
+texture = ExtResource("4_j5dqs")
+
+[node name="CanvasLayer" type="CanvasLayer"]
+script = ExtResource("1_n88i8")
+
+[node name="CreditsScene" parent="." instance=ExtResource("1_2owl7")]
+script = null
+
+[node name="Panel2" type="Panel" parent="CreditsScene"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_2ib3n")
+
+[node name="Label7" type="Label" parent="CreditsScene"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -144.0
+offset_top = -311.0
+offset_right = 188.0
+offset_bottom = -148.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_constants/shadow_offset_y = 9
+theme_override_fonts/font = ExtResource("3_58eob")
+theme_override_font_sizes/font_size = 85
+text = "Credits"
+
+[node name="Label8" type="Label" parent="CreditsScene"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -227.0
+offset_top = -53.0
+offset_right = 105.0
+offset_bottom = 110.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.642019, 0.642019)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_constants/shadow_offset_y = 9
+theme_override_fonts/font = ExtResource("3_58eob")
+theme_override_font_sizes/font_size = 85
+text = "Ivan "
+
+[node name="Label9" type="Label" parent="CreditsScene"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -156.0
+offset_top = -117.0
+offset_right = 176.0
+offset_bottom = 46.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.604762, 0.604762)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_constants/shadow_offset_y = 9
+theme_override_fonts/font = ExtResource("3_58eob")
+theme_override_font_sizes/font_size = 85
+text = "Radek"
+
+[node name="Label10" type="Label" parent="CreditsScene"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 27.0
+offset_top = -118.0
+offset_right = 359.0
+offset_bottom = 45.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.739348, 0.739348)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_constants/shadow_offset_y = 9
+theme_override_fonts/font = ExtResource("3_58eob")
+theme_override_font_sizes/font_size = 85
+text = "Sergei"
+
+[node name="Label11" type="Label" parent="CreditsScene"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -99.0
+offset_top = 4.0
+offset_right = 231.0
+offset_bottom = 167.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.744499, 0.744499)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_constants/shadow_offset_y = 9
+theme_override_fonts/font = ExtResource("3_58eob")
+theme_override_font_sizes/font_size = 85
+text = "Glo"
+
+[node name="Label12" type="Label" parent="CreditsScene"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 8.0
+offset_top = -50.0
+offset_right = 340.0
+offset_bottom = 113.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.64465, 0.64465)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_constants/shadow_offset_y = 9
+theme_override_fonts/font = ExtResource("3_58eob")
+theme_override_font_sizes/font_size = 85
+text = "Ceyhun"
+
+[node name="Button2" type="Button" parent="CreditsScene"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -239.0
+offset_top = -127.0
+offset_right = -200.0
+offset_bottom = -88.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(1.14575, 1.05159)
+theme_override_styles/focus = SubResource("StyleBoxEmpty_td31k")
+theme_override_styles/hover = SubResource("StyleBoxTexture_12h36")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_aj1mk")
+theme_override_styles/normal = SubResource("StyleBoxTexture_idlon")
+
+[connection signal="pressed" from="CreditsScene/Button2" to="." method="_on_button_2_pressed"]

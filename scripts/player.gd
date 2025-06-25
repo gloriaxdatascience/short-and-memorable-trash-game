@@ -14,7 +14,6 @@ var SPEED = WALK_SPEED
 var on_bike = false
 var bike_node = null
 var holding_item = false
-var Inventory 
 
 var can_get_off_bike = false
 
@@ -25,6 +24,8 @@ func _ready() -> void:
 	upland = get_tree().root.get_node("Main/TrueUplandLayer")
 	
 func _physics_process(delta: float) -> void:
+	if Inventory.game_is_paused: return
+	
 	update_animation()
 	if velocity.x < 0:
 		sprite_on_foot.flip_h = false
@@ -33,8 +34,8 @@ func _physics_process(delta: float) -> void:
 		sprite_on_foot.flip_h = true
 		sprite_on_bike.flip_h = true
 		
-	if Input.is_action_just_pressed("escape_to_menu"):
-		get_tree().quit()
+	#if Input.is_action_just_pressed("escape_to_menu"):
+		#get_tree().quit()
 	
 	if is_on_floor() or player_position.y:
 		var horizontal_direction := Input.get_axis("ui_left", "ui_right")

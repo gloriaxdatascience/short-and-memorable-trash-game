@@ -10,7 +10,7 @@ config_version=5
 
 [application]
 
-config/name="Project-Eco"
+config/name="Project-Eco Final"
 run/main_scene="uid://dmboqlq6o6mrx"
 config/features=PackedStringArray("4.4", "Forward Plus")
 config/icon="res://icons/icon.svg"
