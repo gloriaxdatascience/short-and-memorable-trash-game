@@ -1,7 +1,8 @@
-[gd_scene load_steps=5 format=3 uid="uid://ovc2cjqbtem0"]
+[gd_scene load_steps=6 format=3 uid="uid://ovc2cjqbtem0"]
 
 [ext_resource type="Script" uid="uid://yf4xqbey5nqk" path="res://scripts/trash_bin.gd" id="1_36rrl"]
 [ext_resource type="Texture2D" uid="uid://dc8gw6qx66igi" path="res://icons/icon.svg" id="2_np5m3"]
+[ext_resource type="Script" uid="uid://f71utby5ko0l" path="res://scripts/produced_item.gd" id="2_pf1dk"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_36rrl"]
 size = Vector2(46, 51)
@@ -19,9 +20,9 @@ position = Vector2(0, -0.5)
 shape = SubResource("RectangleShape2D_36rrl")
 
 [node name="ProducedItem" type="Area2D" parent="."]
+script = ExtResource("2_pf1dk")
 
 [node name="Sprite2D" type="Sprite2D" parent="ProducedItem"]
-scale = Vector2(0.2, 0.2)
 texture = ExtResource("2_np5m3")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="ProducedItem"]
