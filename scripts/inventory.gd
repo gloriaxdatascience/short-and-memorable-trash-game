@@ -15,6 +15,7 @@ func _ready() -> void:
 	main_scene = get_tree().get_current_scene()
 	player_node = get_tree().root.get_node("Main/Player")
 	
+	
 func _process(delta: float) -> void:
 	if Input.is_action_just_pressed("drop_an_item"):
 		Inventory.drop_item()

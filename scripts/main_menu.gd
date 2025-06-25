@@ -2,7 +2,7 @@ extends Control
 
 
 func _on_start_pressed() -> void:
-	pass #get_tree().change_scene_to_file()
+	get_tree().change_scene_to_file("res://scenes/Main.tscn")
 
 
 
@@ -12,4 +12,7 @@ func _on_exit_pressed() -> void:
 
 func _on_credits_pressed() -> void:
 	#pass # Replace with function body.
-	get_tree().change_scene_to_file("res://credits_scene.tscn")
+	get_tree().change_scene_to_file("res://scenes/credits_scene.tscn")
+
+func _on_back_pressed() -> void:
+	get_tree().change_scene_to_file("res://scenes/main_menu.tscn")

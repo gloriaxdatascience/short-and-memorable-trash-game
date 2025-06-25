@@ -3,7 +3,7 @@ extends Area2D
 @export var trash_type := "default"
 @export var trash_versions := 1
 @onready var sprite = $Sprite2D
-@onready var main_scene = get_tree().get_current_scene()
+@onready var main_scene = get_tree().root.get_node("Main")
 
 var player_in_range := false
 var player_node

@@ -14,6 +14,7 @@ var SPEED = WALK_SPEED
 var on_bike = false
 var bike_node = null
 var holding_item = false
+var Inventory 
 
 var can_get_off_bike = false
 
@@ -31,6 +32,9 @@ func _physics_process(delta: float) -> void:
 	elif velocity.x > 0:
 		sprite_on_foot.flip_h = true
 		sprite_on_bike.flip_h = true
+		
+	if Input.is_action_just_pressed("escape_to_menu"):
+		get_tree().quit()
 	
 	if is_on_floor() or player_position.y:
 		var horizontal_direction := Input.get_axis("ui_left", "ui_right")
@@ -66,6 +70,8 @@ func _physics_process(delta: float) -> void:
 		exit_bike()
 	if Input.is_action_just_released("mount_bike"):
 		can_get_off_bike = true
+		
+	
 
 func set_ladder(cur_ladder : Area2D):
 	ladder = cur_ladder

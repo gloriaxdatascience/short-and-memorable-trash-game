@@ -1,14 +1,14 @@
 [gd_scene load_steps=18 format=3 uid="uid://q846t5kryegk"]
 
-[ext_resource type="Texture2D" uid="uid://dc8gw6qx66igi" path="res://icons/icon.svg" id="1_7vrkn"]
 [ext_resource type="Script" uid="uid://cxoslvs5ymf1r" path="res://scripts/main_menu.gd" id="1_fu7sn"]
 [ext_resource type="FontFile" uid="uid://b72yddqwituse" path="res://resources/GrapeSoda.ttf" id="2_fu7sn"]
+[ext_resource type="Texture2D" uid="uid://jlievxhp6uuj" path="res://art/images/FullScreenPlans/Menu.png" id="2_rtw2f"]
 [ext_resource type="Texture2D" uid="uid://d3043l7ve30v5" path="res://art/images/Buttons/Exit.png" id="3_rtw2f"]
 [ext_resource type="Texture2D" uid="uid://b5en7wgdor0e" path="res://art/images/Buttons/Play.png" id="4_oa1go"]
 [ext_resource type="Texture2D" uid="uid://boi2q21ftgl5j" path="res://art/images/Buttons/Credits.png" id="5_tbmy8"]
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_jix8l"]
-texture = ExtResource("1_7vrkn")
+texture = ExtResource("2_rtw2f")
 modulate_color = Color(0.537011, 0.537011, 0.537011, 1)
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_7vrkn"]
@@ -60,8 +60,6 @@ layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
-offset_left = -1.0
-offset_right = -1.0
 grow_horizontal = 2
 grow_vertical = 2
 theme_override_styles/panel = SubResource("StyleBoxTexture_jix8l")
@@ -73,13 +71,14 @@ anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
-offset_left = -326.0
-offset_top = 99.0
-offset_right = 326.0
-offset_bottom = 216.0
+offset_left = -79.0
+offset_top = -38.0
+offset_right = 371.0
+offset_bottom = 44.0
 grow_horizontal = 2
 grow_vertical = 2
-theme_override_constants/separation = 150
+scale = Vector2(0.349639, 0.476622)
+theme_override_constants/separation = 45
 
 [node name="Button3" type="Button" parent="VBoxContainer"]
 layout_mode = 2
@@ -130,12 +129,13 @@ anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
-offset_left = -194.0
-offset_top = -249.0
-offset_right = 185.0
-offset_bottom = -121.0
+offset_left = -204.0
+offset_top = -125.0
+offset_right = 416.0
+offset_bottom = 3.0
 grow_horizontal = 2
 grow_vertical = 2
+scale = Vector2(0.675775, 0.625158)
 theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
 theme_override_constants/shadow_offset_y = 9
 theme_override_fonts/font = ExtResource("2_fu7sn")
@@ -145,5 +145,5 @@ horizontal_alignment = 1
 vertical_alignment = 1
 
 [connection signal="pressed" from="VBoxContainer/Button3" to="." method="_on_exit_pressed"]
-[connection signal="pressed" from="VBoxContainer/Button2" to="." method="_on_credits_pressed"]
-[connection signal="pressed" from="VBoxContainer/Button" to="." method="_on_start_pressed"]
+[connection signal="pressed" from="VBoxContainer/Button2" to="." method="_on_start_pressed"]
+[connection signal="pressed" from="VBoxContainer/Button" to="." method="_on_credits_pressed"]
