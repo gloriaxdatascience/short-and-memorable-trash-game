@@ -1,0 +1,20 @@
+[gd_scene load_steps=4 format=3 uid="uid://cddu06lsr3f5d"]
+
+[ext_resource type="Texture2D" uid="uid://bs6jpwgsfjdnr" path="res://art/images/Quests/BikeBroken.png" id="1_0wjl3"]
+[ext_resource type="Script" uid="uid://d0v67kckujfmp" path="res://scripts/bicycle.gd" id="1_b0y0j"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_b0y0j"]
+size = Vector2(24, 24)
+
+[node name="Bicycle" type="Area2D"]
+script = ExtResource("1_b0y0j")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("1_0wjl3")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(1, 1)
+shape = SubResource("RectangleShape2D_b0y0j")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
+[connection signal="body_exited" from="." to="." method="_on_body_exited"]

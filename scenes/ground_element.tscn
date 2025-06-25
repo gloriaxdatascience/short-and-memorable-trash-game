@@ -1,0 +1,17 @@
+[gd_scene load_steps=3 format=3 uid="uid://b4h1psgp0woa5"]
+
+[ext_resource type="Script" uid="uid://b6f8fmsxqohgt" path="res://scripts/ground_element.gd" id="1_vohhx"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_2nxr8"]
+size = Vector2(32, 32)
+
+[node name="StaticBody2D" type="StaticBody2D"]
+script = ExtResource("1_vohhx")
+
+[node name="Sprite_Base" type="Sprite2D" parent="."]
+
+[node name="Sprite_Grass" type="Sprite2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_2nxr8")
+one_way_collision = true

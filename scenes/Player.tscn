@@ -1,0 +1,174 @@
+[gd_scene load_steps=32 format=3 uid="uid://f3j5d34anajj"]
+
+[ext_resource type="Script" uid="uid://f4ab6f3lst1a" path="res://scripts/player.gd" id="1_kpjcp"]
+[ext_resource type="Texture2D" uid="uid://cb3x560dgsakb" path="res://art/images/Characters/BikeRide/BikeRide1.png" id="3_7wy67"]
+[ext_resource type="Script" uid="uid://b7u8oyw5g1o7i" path="res://scripts/camera_2d.gd" id="3_kne1u"]
+[ext_resource type="Texture2D" uid="uid://c161n7ry3g5ym" path="res://art/images/Characters/BikeRide/BikeRide2.png" id="4_q26ax"]
+[ext_resource type="Texture2D" uid="uid://du12g7vh0tks5" path="res://art/images/Characters/BikeRide/BikeRide3.png" id="5_p01ps"]
+[ext_resource type="Texture2D" uid="uid://boho7egf7cahs" path="res://art/images/Characters/BikeRide/BikeRide4.png" id="6_m7dl7"]
+[ext_resource type="Texture2D" uid="uid://dwjrbx8m2ongc" path="res://art/images/Characters/BikeRide/BikeRide5.png" id="7_48og4"]
+[ext_resource type="Texture2D" uid="uid://b775b87qi28ka" path="res://art/images/Characters/HoldingIdle/HoldingIdle1.png" id="8_xmpta"]
+[ext_resource type="Texture2D" uid="uid://bkpn3dg8kuog8" path="res://art/images/Characters/HoldingIdle/HoldingIdle2.png" id="9_mrbh7"]
+[ext_resource type="Texture2D" uid="uid://35r7524jma7v" path="res://art/images/Characters/HoldingIdle/HoldingIdle3.png" id="10_lrhq4"]
+[ext_resource type="Texture2D" uid="uid://cadvngx8d2dmx" path="res://art/images/Characters/HoldingIdle/HoldingIdle4.png" id="11_ibubc"]
+[ext_resource type="Texture2D" uid="uid://dbxfcl5igf7he" path="res://art/images/Characters/HoldingIdle/HoldingIdle5.png" id="12_gueye"]
+[ext_resource type="Texture2D" uid="uid://bgr06226l80w6" path="res://art/images/Characters/HoldingIdle/HoldingIdle6.png" id="13_3tfrk"]
+[ext_resource type="Texture2D" uid="uid://bobkgalanv1v1" path="res://art/images/Characters/HoldingIdle/HoldingIdle7.png" id="14_f7new"]
+[ext_resource type="Texture2D" uid="uid://c874y5pr8vhus" path="res://art/images/Characters/HoldingWalk/WalkingHolding1.png" id="15_ravlb"]
+[ext_resource type="Texture2D" uid="uid://ddcyoc0ynpd6t" path="res://art/images/Characters/HoldingWalk/WalkingHolding2.png" id="16_6efpq"]
+[ext_resource type="Texture2D" uid="uid://cic2hwarnqu5h" path="res://art/images/Characters/HoldingWalk/WalkingHolding3.png" id="17_fhngp"]
+[ext_resource type="Texture2D" uid="uid://mtlvg4vri0jo" path="res://art/images/Characters/HoldingWalk/WalkingHolding4.png" id="18_nd6qy"]
+[ext_resource type="Texture2D" uid="uid://dsx54ai4rp0dp" path="res://art/images/Characters/NormalIdle/Idle1.png" id="19_23wgl"]
+[ext_resource type="Texture2D" uid="uid://cgjvpoiuajv1w" path="res://art/images/Characters/NormalIdle/Idle2.png" id="20_u4q42"]
+[ext_resource type="Texture2D" uid="uid://ba63y8gef3yg8" path="res://art/images/Characters/NormalIdle/Idle3.png" id="21_ctcj5"]
+[ext_resource type="Texture2D" uid="uid://6arpmnfcxx0o" path="res://art/images/Characters/NormalIdle/Idle4.png" id="22_chpgb"]
+[ext_resource type="Texture2D" uid="uid://b5lu1njxvwjhs" path="res://art/images/Characters/NormalIdle/Idle5.png" id="23_xjpfi"]
+[ext_resource type="Texture2D" uid="uid://x7fkv6uhsqn4" path="res://art/images/Characters/NormalIdle/Idle6.png" id="24_po6o7"]
+[ext_resource type="Texture2D" uid="uid://bg1pdae1fuq32" path="res://art/images/Characters/NormalIdle/Idle7.png" id="25_b3xlj"]
+[ext_resource type="Texture2D" uid="uid://nrsepuf3wtkt" path="res://art/images/Characters/NormalWalk/Walking1.png" id="26_4cdfs"]
+[ext_resource type="Texture2D" uid="uid://dx0adxbmt8fwy" path="res://art/images/Characters/NormalWalk/Walking2.png" id="27_njqbf"]
+[ext_resource type="Texture2D" uid="uid://hhv4dsf321if" path="res://art/images/Characters/NormalWalk/Walking3.png" id="28_ffn1m"]
+[ext_resource type="Texture2D" uid="uid://chhpqshrtb43h" path="res://art/images/Characters/NormalWalk/Walking4.png" id="29_mft6i"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_xhfnw"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_7wy67")
+}],
+"loop": true,
+"name": &"bikeIdle",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_7wy67")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_q26ax")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_p01ps")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_m7dl7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_48og4")
+}],
+"loop": true,
+"name": &"bikeRide",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("8_xmpta")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_mrbh7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_lrhq4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_ibubc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_gueye")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_3tfrk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_f7new")
+}],
+"loop": true,
+"name": &"holdIdle",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("15_ravlb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_6efpq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_fhngp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_nd6qy")
+}],
+"loop": true,
+"name": &"holdWalk",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 3.0,
+"texture": ExtResource("19_23wgl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_u4q42")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_ctcj5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_chpgb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_xjpfi")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_po6o7")
+}, {
+"duration": 3.0,
+"texture": ExtResource("25_b3xlj")
+}],
+"loop": true,
+"name": &"idle",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("26_4cdfs")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_njqbf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_ffn1m")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_mft6i")
+}],
+"loop": true,
+"name": &"walk",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_kpjcp"]
+size = Vector2(38, 32)
+
+[node name="CharacterBody2D" type="CharacterBody2D"]
+script = ExtResource("1_kpjcp")
+
+[node name="sprite_on_foot" type="AnimatedSprite2D" parent="."]
+sprite_frames = SubResource("SpriteFrames_xhfnw")
+animation = &"idle"
+frame_progress = 0.471733
+flip_h = true
+
+[node name="sprite_on_bike" type="AnimatedSprite2D" parent="."]
+sprite_frames = SubResource("SpriteFrames_xhfnw")
+animation = &"bikeIdle"
+flip_h = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_kpjcp")
+
+[node name="Camera2D" type="Camera2D" parent="."]
+offset = Vector2(0, -96)
+limit_top = 96
+limit_right = 4299
+script = ExtResource("3_kne1u")

@@ -1,0 +1,37 @@
+[gd_scene load_steps=6 format=3 uid="uid://53sflqgid47a"]
+
+[ext_resource type="Script" uid="uid://0v6188t2gf7d" path="res://scripts/bridge.gd" id="1_jvmcf"]
+[ext_resource type="Texture2D" uid="uid://c20vvelmqkips" path="res://art/images/Quests/BridgeBroken.png" id="2_jvmcf"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_jvmcf"]
+size = Vector2(42, 75)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_iysm1"]
+size = Vector2(200, 32)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_xy2vu"]
+size = Vector2(20, 128)
+
+[node name="Bridge" type="Area2D"]
+script = ExtResource("1_jvmcf")
+
+[node name="InteractionZone" type="CollisionShape2D" parent="."]
+position = Vector2(-114, -11.5)
+shape = SubResource("RectangleShape2D_jvmcf")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("2_jvmcf")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="."]
+
+[node name="TraverseZone" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(0.5, 12)
+shape = SubResource("RectangleShape2D_iysm1")
+disabled = true
+
+[node name="Roadblock" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(-82, -39)
+shape = SubResource("RectangleShape2D_xy2vu")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
+[connection signal="body_exited" from="." to="." method="_on_body_exited"]
