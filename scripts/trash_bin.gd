@@ -2,8 +2,11 @@ extends Area2D
 
 signal fill_updated(fill_ratio, number_of_scene, sender: Node)
 
+const TRASH_POS_Y = 250
+
 @export var number_of_scene: int
 @export var bin_type = "default"
+@export var throw_range := 100
 @export var capacity := 4
 var items: Array[Area2D] = []
 var current_items := 0
@@ -46,6 +49,22 @@ func get_fill_ratio():
 
 func update_fill_dependents():
 	emit_signal("fill_updated", get_fill_ratio(), number_of_scene, self)
+
+## function used when throwing items out of a bin
+func empty_out() -> void:
+	for i in range(current_items):
+		var trash_piece = items[i]
+		
+		# calculate positions for trash pieces to end up
+		var origin = global_position
+		var offset = (throw_range * i / max(1, current_items - 1)) - (throw_range / 2)
+		var end_point = Vector2(origin.x + offset, TRASH_POS_Y)
+		
+		Inventory.main_scene.add_child(trash_piece)
+		trash_piece.throw(origin, end_point)
+	# reset trash bin to empty
+	items.clear()
+	current_items = 0
 	
 func _on_body_entered(body: Node2D) -> void:
 	if body.name == "Player":
