@@ -260,7 +260,7 @@ trash_type = "plastic"
 trash_versions = 2
 
 [node name="Trash23" parent="." instance=ExtResource("17_8cp6k")]
-position = Vector2(662, 250)
+position = Vector2(233, 248)
 trash_type = "plastic"
 trash_versions = 2
 

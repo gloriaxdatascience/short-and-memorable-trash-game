@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://ccvbintu365b2"
-path="res://.godot/imported/Bridge.png-fd5b5366059e5a0e63f4ebcbbff309c0.ctex"
+uid="uid://bsa7b3pkifjvo"
+path="res://.godot/imported/ProducedItem2.png-5e5ac5717fa996c74fee9623bff7cb88.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://art/images/ProducedItems/Bridge.png"
-dest_files=["res://.godot/imported/Bridge.png-fd5b5366059e5a0e63f4ebcbbff309c0.ctex"]
+source_file="res://art/images/ProducedItems/ProducedItem2.png"
+dest_files=["res://.godot/imported/ProducedItem2.png-5e5ac5717fa996c74fee9623bff7cb88.ctex"]
 
 [params]
 

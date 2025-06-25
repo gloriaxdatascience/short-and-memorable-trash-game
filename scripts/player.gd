@@ -51,7 +51,7 @@ func _physics_process(delta: float) -> void:
 		velocity.y = JUMP_VELOCITY
 	
 	if ladder != null:
-		if not ladder.is_broken and ladder.player_in_range:
+		if not ladder.is_broken and ladder.player_in_range and not on_bike:
 			upland.collision_enabled = false
 			
 			var vertical_direction := Input.get_axis("ui_up", "ui_down")
@@ -66,7 +66,7 @@ func _physics_process(delta: float) -> void:
 	# Get the input direction and handle the movement/deceleration.
 	# As good practice, you should replace UI actions with custom gameplay actions.
 	
-	if on_bike and Input.is_action_just_pressed("exit_bike") and can_get_off_bike:
+	if on_bike and Input.is_action_just_pressed("exit_bike") and can_get_off_bike and is_on_floor():
 		exit_bike()
 	if Input.is_action_just_released("mount_bike"):
 		can_get_off_bike = true
