@@ -1,8 +1,11 @@
-[gd_scene load_steps=15 format=3 uid="uid://q846t5kryegk"]
+[gd_scene load_steps=18 format=3 uid="uid://q846t5kryegk"]
 
 [ext_resource type="Texture2D" uid="uid://dc8gw6qx66igi" path="res://icons/icon.svg" id="1_7vrkn"]
 [ext_resource type="Script" uid="uid://cxoslvs5ymf1r" path="res://scripts/main_menu.gd" id="1_fu7sn"]
 [ext_resource type="FontFile" uid="uid://b72yddqwituse" path="res://resources/GrapeSoda.ttf" id="2_fu7sn"]
+[ext_resource type="Texture2D" uid="uid://d3043l7ve30v5" path="res://art/images/Buttons/Exit.png" id="3_rtw2f"]
+[ext_resource type="Texture2D" uid="uid://b5en7wgdor0e" path="res://art/images/Buttons/Play.png" id="4_oa1go"]
+[ext_resource type="Texture2D" uid="uid://boi2q21ftgl5j" path="res://art/images/Buttons/Credits.png" id="5_tbmy8"]
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_jix8l"]
 texture = ExtResource("1_7vrkn")
@@ -11,28 +14,37 @@ modulate_color = Color(0.537011, 0.537011, 0.537011, 1)
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_7vrkn"]
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_8qtwp"]
+texture = ExtResource("3_rtw2f")
 modulate_color = Color(0.780392, 0.780392, 0.780392, 1)
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_dy7ct"]
+texture = ExtResource("3_rtw2f")
 modulate_color = Color(0.623529, 0.623529, 0.623529, 1)
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_0o4t1"]
+texture = ExtResource("3_rtw2f")
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_0k4wn"]
+texture = ExtResource("4_oa1go")
 modulate_color = Color(0.780392, 0.780392, 0.780392, 1)
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_j5v2v"]
+texture = ExtResource("4_oa1go")
 modulate_color = Color(0.623529, 0.623529, 0.623529, 1)
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_iotk1"]
+texture = ExtResource("4_oa1go")
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_glbon"]
+texture = ExtResource("5_tbmy8")
 modulate_color = Color(0.781407, 0.781407, 0.781407, 1)
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_nlkkf"]
+texture = ExtResource("5_tbmy8")
 modulate_color = Color(0.62356, 0.62356, 0.62356, 1)
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_qe12f"]
+texture = ExtResource("5_tbmy8")
 
 [node name="MainMenu" type="Control"]
 layout_mode = 3
