@@ -79,7 +79,8 @@ func _on_body_entered(body: Node2D) -> void:
 func _on_body_exited(body: Node2D) -> void:
 	if body.name == "Player":
 		player_in_range = false # Replace with function body.
-		Inventory.set_trash_bin(null)
+		if Inventory.trash_bin == self:
+			Inventory.set_trash_bin(null)
 		if not is_item_produced:
 			switch_hint()
 		
