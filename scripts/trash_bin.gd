@@ -46,9 +46,6 @@ func _process(delta: float) -> void:
 func load_texture_by_type():
 	var path = "res://art/images/Bins/%s.png" % bin_type
 	sprite.texture = load(path)
-	
-func load_hint_by_type():
-	var path =  "res://art"
 
 func get_fill_ratio():
 	return clamp(float(current_items) / float(capacity), 0.0, 1.0)

@@ -1,0 +1,35 @@
+[gd_scene load_steps=4 format=3 uid="uid://d38x0nyk6c8q3"]
+
+[ext_resource type="Script" uid="uid://d01kknsx2aqmd" path="res://scripts/flower_bed.gd" id="1_6n0w0"]
+[ext_resource type="Texture2D" uid="uid://dyb15jwth7pck" path="res://art/images/Quests/FlowersDead.png" id="1_n0yiv"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_6n0w0"]
+size = Vector2(50, 21)
+
+[node name="FlowerBed" type="Node2D"]
+script = ExtResource("1_6n0w0")
+
+[node name="RightBed" type="Area2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="RightBed"]
+position = Vector2(71, 0)
+shape = SubResource("RectangleShape2D_6n0w0")
+
+[node name="Sprite2D" type="Sprite2D" parent="RightBed"]
+position = Vector2(71, 0)
+texture = ExtResource("1_n0yiv")
+
+[node name="LeftBed" type="Area2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="LeftBed"]
+position = Vector2(-71, 0)
+shape = SubResource("RectangleShape2D_6n0w0")
+
+[node name="Sprite2D" type="Sprite2D" parent="LeftBed"]
+position = Vector2(-71, 0)
+texture = ExtResource("1_n0yiv")
+
+[connection signal="body_entered" from="RightBed" to="." method="_on_body_entered"]
+[connection signal="body_exited" from="RightBed" to="." method="_on_body_exited"]
+[connection signal="body_entered" from="LeftBed" to="." method="_on_body_entered"]
+[connection signal="body_exited" from="LeftBed" to="." method="_on_body_exited"]
