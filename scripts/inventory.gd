@@ -51,7 +51,8 @@ func put_items_in_trash(bin):
 		items.erase(trash_node)
 		trash_node.is_carried = false
 		player_node.remove_child(trash_node)
-		if trash_node.trash_type.substr(0, 3) == trash_bin.bin_type.substr(0, 3):
+		#if trash_node.trash_type.substr(0, 3) == trash_bin.bin_type.substr(0, 3):
+		if trash_node.trash_type.substr(0, 3) in trash_bin.accept_types:
 			#trash_node.queue_free()
 			emit_signal("inventory_updated")
 		else:

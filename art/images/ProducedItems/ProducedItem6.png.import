@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bsge4nvqlfbof"
-path="res://.godot/imported/BiomulBridge.png-59fd15223ecac0fe10944d382e866f81.ctex"
+uid="uid://bud48v6afg461"
+path="res://.godot/imported/ProducedItem6.png-e05a7766b09601c36a4187925b14786b.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://art/images/Bins/BiomulBridge.png"
-dest_files=["res://.godot/imported/BiomulBridge.png-59fd15223ecac0fe10944d382e866f81.ctex"]
+source_file="res://art/images/ProducedItems/ProducedItem6.png"
+dest_files=["res://.godot/imported/ProducedItem6.png-e05a7766b09601c36a4187925b14786b.ctex"]
 
 [params]
 

@@ -170,5 +170,5 @@ shape = SubResource("RectangleShape2D_kpjcp")
 [node name="Camera2D" type="Camera2D" parent="."]
 offset = Vector2(0, -96)
 limit_top = 96
-limit_right = 4299
+limit_right = 4190
 script = ExtResource("3_kne1u")

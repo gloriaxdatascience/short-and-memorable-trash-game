@@ -1,15 +1,20 @@
-[gd_scene load_steps=36 format=4 uid="uid://dmboqlq6o6mrx"]
+[gd_scene load_steps=41 format=4 uid="uid://dmboqlq6o6mrx"]
 
 [ext_resource type="Texture2D" uid="uid://dkb3fgb85280g" path="res://art/images/Backgrounds/SkyWhole.png" id="1_2ofn6"]
 [ext_resource type="PackedScene" uid="uid://cafeq4r8n12e0" path="res://scenes/main_menu_overlay.tscn" id="1_e2s0e"]
 [ext_resource type="PackedScene" uid="uid://cpw2v7qpi7f7f" path="res://scenes/credit_scene_overlay.tscn" id="2_gsxep"]
 [ext_resource type="PackedScene" uid="uid://dkyaeyrql1h51" path="res://scenes/tree.tscn" id="2_xa025"]
 [ext_resource type="Script" uid="uid://co7xt684lrqeq" path="res://scripts/dead_layer.gd" id="4_fs0b5"]
+[ext_resource type="Texture2D" uid="uid://cug14hsm158xu" path="res://art/images/Houses/Post.png" id="5_2c4at"]
 [ext_resource type="TileSet" uid="uid://c8iy0yl0qsi1x" path="res://art/images/Dirt-parts/Ground_Tileset.tres" id="5_e2s0e"]
 [ext_resource type="Texture2D" uid="uid://c17wat371l48p" path="res://art/images/Tutorial/Walk/Walk1.png" id="5_ma7h6"]
 [ext_resource type="Texture2D" uid="uid://d0nhyix71der1" path="res://art/images/Tutorial/Walk/Walk2.png" id="6_e2s0e"]
+[ext_resource type="Texture2D" uid="uid://d3rvdqtvff324" path="res://art/images/Houses/BlueHouse.png" id="6_g6wdg"]
 [ext_resource type="Texture2D" uid="uid://4dm418t0o3b3" path="res://art/images/Tutorial/Walk/Walk3.png" id="7_gsxep"]
+[ext_resource type="Texture2D" uid="uid://b3u27pqjds6u" path="res://art/images/Houses/GreenHouse.png" id="7_hq6as"]
+[ext_resource type="Texture2D" uid="uid://cy6tooeyivf71" path="res://art/images/Houses/PurpleHouse.png" id="8_kxyth"]
 [ext_resource type="Texture2D" uid="uid://dxu48fjejetq5" path="res://art/images/Tutorial/Walk/Walk4.png" id="8_v0vrg"]
+[ext_resource type="Texture2D" uid="uid://c6vf1fqb14ll5" path="res://art/images/Houses/RedHouse.png" id="9_cobve"]
 [ext_resource type="Texture2D" uid="uid://bsjwg11ebd51l" path="res://art/images/Tutorial/PickUp/PickUp1.png" id="10_pnhog"]
 [ext_resource type="Texture2D" uid="uid://doh6udb25watm" path="res://art/images/Tutorial/PickUp/PickUp2.png" id="11_2c4at"]
 [ext_resource type="Texture2D" uid="uid://2qjue0wib33l" path="res://art/images/Tutorial/IntoBin/IntoBin1.png" id="12_g6wdg"]
@@ -119,7 +124,7 @@ layer = 2
 visible = false
 
 [node name="SkyWhole" type="Sprite2D" parent="."]
-position = Vector2(1889, 144)
+position = Vector2(1919, 144)
 texture = ExtResource("1_2ofn6")
 
 [node name="Scene1 Tree Group" type="Node2D" parent="."]
@@ -190,8 +195,60 @@ number_of_scene = 4
 position = Vector2(1650, 200)
 number_of_scene = 4
 
+[node name="Town Background Objects" type="Node2D" parent="."]
+
+[node name="Scene 5 Tree Group" type="Node2D" parent="Town Background Objects"]
+
+[node name="Tree1" parent="Town Background Objects/Scene 5 Tree Group" instance=ExtResource("2_xa025")]
+position = Vector2(2224, 200)
+number_of_scene = 5
+
+[node name="Tree2" parent="Town Background Objects/Scene 5 Tree Group" instance=ExtResource("2_xa025")]
+position = Vector2(2557, 200)
+number_of_scene = 5
+
+[node name="Scene 6 Tree Group" type="Node2D" parent="Town Background Objects"]
+
+[node name="Tree1" parent="Town Background Objects/Scene 6 Tree Group" instance=ExtResource("2_xa025")]
+position = Vector2(2950, 200)
+number_of_scene = 6
+
+[node name="Tree2" parent="Town Background Objects/Scene 6 Tree Group" instance=ExtResource("2_xa025")]
+position = Vector2(3100, 200)
+number_of_scene = 6
+
+[node name="Scene 7 Tree Group" type="Node2D" parent="Town Background Objects"]
+
+[node name="Tree1" parent="Town Background Objects/Scene 7 Tree Group" instance=ExtResource("2_xa025")]
+position = Vector2(3143, 200)
+number_of_scene = 7
+
+[node name="Tree2" parent="Town Background Objects/Scene 7 Tree Group" instance=ExtResource("2_xa025")]
+position = Vector2(3392, 200)
+number_of_scene = 7
+
+[node name="PurpleHouse" type="Sprite2D" parent="Town Background Objects"]
+position = Vector2(2385, 159)
+texture = ExtResource("8_kxyth")
+
+[node name="GreenHouse" type="Sprite2D" parent="Town Background Objects"]
+position = Vector2(2847, 160)
+texture = ExtResource("7_hq6as")
+
+[node name="BlueHouse" type="Sprite2D" parent="Town Background Objects"]
+position = Vector2(3526, 160)
+texture = ExtResource("6_g6wdg")
+
+[node name="RedHouse" type="Sprite2D" parent="Town Background Objects"]
+position = Vector2(3714, 160)
+texture = ExtResource("9_cobve")
+
+[node name="Post" type="Sprite2D" parent="Town Background Objects"]
+position = Vector2(4074, 193)
+texture = ExtResource("5_2c4at")
+
 [node name="TrueGroundLayer" type="TileMapLayer" parent="."]
-tile_map_data = PackedByteArray("AAAAAAgAEQAAAAMAAAABAAgAEQAAAAMAAAACAAgAEQAAAAMAAAADAAgAEQAAAAMAAAAEAAgAEQAAAAMAAAAFAAgAEQAAAAMAAAAGAAgAEQAAAAMAAAAHAAgAEQAAAAMAAAAIAAgAEQAAAAMAAAAJAAgAEQAAAAMAAAAKAAgAEQAAAAMAAAALAAgAEQAAAAMAAAAMAAgAEQAAAAMAAAANAAgAEQAAAAMAAAAOAAgAEQAAAAMAAAAPAAgAEQAAAAMAAAD//wgAEQAAAAMAAAD+/wgAEQAAAAMAAAD9/wgAEQAAAAMAAAD8/wgAEQAAAAMAAAD7/wgAEQAAAAMAAAD6/wgAEQAAAAMAAAD5/wgAEQAAAAMAAAD4/wgAEQAAAAMAAAD3/wgAEQAAAAMAAAD2/wgAEQAAAAMAAAD1/wgAEQAAAAMAAAD0/wgAEQAAAAMAAADz/wgAEQAAAAMAAAD6/wYADwAAAAAAAAD6/wcADwAAAAEAAAD5/wYADwAAAAAAAAD5/wcADwAAAAEAAAD4/wYADwAAAAAAAAD4/wcADwAAAAEAAAAQAAgAEQAAAAMAAAARAAgAEQAAAAMAAAASAAgAEQAAAAMAAAATAAgAEQAAAAMAAAAUAAgAEQAAAAMAAAAVAAgAEQAAAAMAAAAWAAgAEQAAAAMAAAAXAAgAEQAAAAMAAAAYAAgAEQAAAAMAAAAZAAgAEQAAAAMAAAAaAAgAEQAAAAMAAAAbAAgAEQAAAAMAAAAcAAgAEQAAAAMAAAAdAAgAEQAAAAMAAAAeAAgAEQAAAAMAAAAfAAgAEQAAAAMAAAAgAAgAEQAAAAMAAAAhAAgAEQAAAAMAAAAiAAgAEQAAAAMAAAAjAAgAEQAAAAMAAAAkAAgADgAAAAAAAAArAAgADgABAAAAAAAsAAgAEQAAAAMAAAAtAAgAEQAAAAMAAAAuAAgAEQAAAAMAAAAvAAgAEQAAAAMAAAAwAAgAEQAAAAMAAAAxAAgAEQAAAAMAAAAyAAgAEQAAAAMAAAAzAAgAEQAAAAMAAAA0AAgAEQAAAAMAAAA1AAgAEQAAAAMAAAA2AAgAEQAAAAMAAAA3AAgAEQAAAAMAAAA4AAgAEQAAAAMAAAA5AAgAEQAAAAMAAAA6AAgAEQAAAAMAAAA7AAgADgACAAAAAAA8AAgAEQABAAQAAAA9AAgAEQABAAQAAAA+AAgAEQABAAQAAAA/AAgAEQABAAQAAAA7AAYADwAAAAAAAAA7AAcADwAAAAEAAABAAAgAEQABAAQAAABBAAgAEQABAAQAAABCAAgAEQABAAQAAABDAAgAEQABAAQAAABEAAgAEQABAAQAAABFAAgAEQABAAQAAABGAAgAEQABAAQAAABHAAgAEQABAAQAAABIAAgAEQABAAQAAABJAAgAEQABAAQAAABKAAgAEQABAAQAAABLAAgAEQABAAQAAABMAAgAEQABAAQAAABNAAgAEQABAAQAAABOAAgAEQABAAQAAABPAAgAEQABAAQAAABQAAgAEQABAAQAAABRAAgAEQABAAQAAABSAAgAEQABAAQAAABTAAgAEQABAAQAAABUAAgAEQABAAQAAABVAAgAEQABAAQAAABWAAgAEQABAAQAAABXAAgAEQABAAQAAABYAAgAEQABAAQAAABZAAgAEQABAAQAAABaAAgAEQABAAQAAABbAAgAEQABAAQAAABcAAgAEQABAAQAAABdAAgAEQABAAQAAABeAAgAEQABAAQAAABfAAgAEQABAAQAAABgAAgAEQABAAQAAABhAAgAEQABAAQAAABiAAgAEQABAAQAAABjAAgAEQABAAQAAABkAAgAEQABAAQAAABlAAgAEQABAAQAAABmAAgAEQABAAQAAABnAAgAEQABAAQAAABoAAgAEQABAAQAAABpAAgAEQABAAQAAABqAAgAEQABAAQAAABrAAgAEQABAAQAAABsAAgAEQABAAQAAABtAAgAEQABAAQAAABuAAgAEQABAAQAAABvAAgAEQABAAQAAABwAAgAEQABAAQAAABxAAgAEQABAAQAAAByAAgAEQABAAQAAABzAAgAEQABAAQAAAB0AAgAEQABAAQAAAB1AAgAEQABAAQAAAB2AAgAEQABAAQAAAB3AAgAEQABAAQAAAB4AAgAEQABAAQAAAB5AAgAEQABAAQAAAB6AAgAEQABAAQAAAB7AAgAEQABAAQAAAB8AAgAEQABAAQAAAB9AAgAEQABAAQAAAB+AAgAEQABAAQAAAB/AAgAEQABAAQAAACAAAgAEQABAAQAAACBAAgAEQABAAQAAACCAAgAEQABAAQAAAA=")
+tile_map_data = PackedByteArray("AAAAAAgAEQAAAAMAAAABAAgAEQAAAAMAAAACAAgAEQAAAAMAAAADAAgAEQAAAAMAAAAEAAgAEQAAAAMAAAAFAAgAEQAAAAMAAAAGAAgAEQAAAAMAAAAHAAgAEQAAAAMAAAAIAAgAEQAAAAMAAAAJAAgAEQAAAAMAAAAKAAgAEQAAAAMAAAALAAgAEQAAAAMAAAAMAAgAEQAAAAMAAAANAAgAEQAAAAMAAAAOAAgAEQAAAAMAAAAPAAgAEQAAAAMAAAD//wgAEQAAAAMAAAD+/wgAEQAAAAMAAAD9/wgAEQAAAAMAAAD8/wgAEQAAAAMAAAD7/wgAEQAAAAMAAAD6/wgAEQAAAAMAAAD5/wgAEQAAAAMAAAD4/wgAEQAAAAMAAAD3/wgAEQAAAAMAAAD2/wgAEQAAAAMAAAD1/wgAEQAAAAMAAAD0/wgAEQAAAAMAAAD6/wYADwAAAAAAAAD6/wcADwAAAAEAAAD5/wYADwAAAAAAAAD5/wcADwAAAAEAAAD4/wYADwAAAAAAAAD4/wcADwAAAAEAAAAQAAgAEQAAAAMAAAARAAgAEQAAAAMAAAASAAgAEQAAAAMAAAATAAgAEQAAAAMAAAAUAAgAEQAAAAMAAAAVAAgAEQAAAAMAAAAWAAgAEQAAAAMAAAAXAAgAEQAAAAMAAAAYAAgAEQAAAAMAAAAZAAgAEQAAAAMAAAAaAAgAEQAAAAMAAAAbAAgAEQAAAAMAAAAcAAgAEQAAAAMAAAAdAAgAEQAAAAMAAAAeAAgAEQAAAAMAAAAfAAgAEQAAAAMAAAAgAAgAEQAAAAMAAAAhAAgAEQAAAAMAAAAiAAgAEQAAAAMAAAAjAAgAEQAAAAMAAAAkAAgADgAAAAAAAAArAAgADgABAAAAAAAsAAgAEQAAAAMAAAAtAAgAEQAAAAMAAAAuAAgAEQAAAAMAAAAvAAgAEQAAAAMAAAAwAAgAEQAAAAMAAAAxAAgAEQAAAAMAAAAyAAgAEQAAAAMAAAAzAAgAEQAAAAMAAAA0AAgAEQAAAAMAAAA1AAgAEQAAAAMAAAA2AAgAEQAAAAMAAAA3AAgAEQAAAAMAAAA4AAgAEQAAAAMAAAA5AAgAEQAAAAMAAAA6AAgAEQAAAAMAAAA7AAgADgACAAAAAAA8AAgAEQABAAQAAAA9AAgAEQABAAQAAAA+AAgAEQABAAQAAAA/AAgAEQABAAQAAAA7AAYADwAAAAAAAAA7AAcADwAAAAEAAABAAAgAEQABAAQAAABBAAgAEQABAAQAAABCAAgAEQABAAQAAABDAAgAEQABAAQAAABEAAgAEQABAAQAAABFAAgAEQABAAQAAABGAAgAEQABAAQAAABHAAgAEQABAAQAAABIAAgAEQABAAQAAABJAAgAEQABAAQAAABKAAgAEQABAAQAAABLAAgAEQABAAQAAABMAAgAEQABAAQAAABNAAgAEQABAAQAAABOAAgAEQABAAQAAABPAAgAEQABAAQAAABQAAgAEQABAAQAAABRAAgAEQABAAQAAABSAAgAEQABAAQAAABTAAgAEQABAAQAAABUAAgAEQABAAQAAABVAAgAEQABAAQAAABWAAgAEQABAAQAAABXAAgAEQABAAQAAABYAAgAEQABAAQAAABZAAgAEQABAAQAAABaAAgAEQABAAQAAABbAAgAEQABAAQAAABcAAgAEQABAAQAAABdAAgAEQABAAQAAABeAAgAEQABAAQAAABfAAgAEQABAAQAAABgAAgAEQABAAQAAABhAAgAEQABAAQAAABiAAgAEQABAAQAAABjAAgAEQABAAQAAABkAAgAEQABAAQAAABlAAgAEQABAAQAAABmAAgAEQABAAQAAABnAAgAEQABAAQAAABoAAgAEQABAAQAAABpAAgAEQABAAQAAABqAAgAEQABAAQAAABrAAgAEQABAAQAAABsAAgAEQABAAQAAABtAAgAEQABAAQAAABuAAgAEQABAAQAAABvAAgAEQABAAQAAABwAAgAEQABAAQAAABxAAgAEQABAAQAAAByAAgAEQABAAQAAABzAAgAEQABAAQAAAB0AAgAEQABAAQAAAB1AAgAEQABAAQAAAB2AAgAEQABAAQAAAB3AAgAEQABAAQAAAB4AAgAEQABAAQAAAB5AAgAEQABAAQAAAB6AAgAEQABAAQAAAB7AAgAEQABAAQAAAB8AAgAEQABAAQAAAB9AAgAEQABAAQAAAB+AAgAEQABAAQAAAB/AAgAEQABAAQAAACAAAgAEQABAAQAAACBAAgAEQABAAQAAACCAAgAEQABAAQAAACDAAgADgACAAAAABA=")
 tile_set = ExtResource("5_e2s0e")
 
 [node name="TrueUplandLayer" type="TileMapLayer" parent="."]
@@ -205,7 +262,7 @@ collision_enabled = false
 script = ExtResource("4_fs0b5")
 
 [node name="Scene1DeadLayer" type="TileMapLayer" parent="."]
-tile_map_data = PackedByteArray("AADz/wgAEQAAAAAAAAD0/wgAEQAAAAAAAAD1/wgAEQAAAAAAAAD2/wgAEQAAAAAAAAD3/wgAEQAAAAAAAAD4/wgAEQAAAAAAAAD5/wgAEQAAAAAAAAD6/wgAEQAAAAAAAAD7/wgAEQAAAAAAAAD8/wgAEQAAAAAAAAD9/wgAEQAAAAAAAAD+/wgAEQAAAAAAAAD//wgAEQAAAAAAAAAAAAgAEQAAAAAAAAABAAgAEQAAAAAAAAACAAgAEQAAAAAAAAADAAgAEQAAAAAAAAAEAAgAEQAAAAAAAAAFAAgAEQAAAAAAAAAGAAgAEQAAAAAAAAAHAAgAEQAAAAAAAAAIAAgAEQAAAAAAAAAJAAgAEQAAAAAAAAAKAAgAEQAAAAAAAAALAAgAEQAAAAAAAAAMAAgAEQAAAAAAAAANAAgAEQAAAAAAAAAOAAgAEQAAAAAAAAAPAAgAEQAAAAAAAAA=")
+tile_map_data = PackedByteArray("AAD0/wgAEQAAAAAAAAD1/wgAEQAAAAAAAAD2/wgAEQAAAAAAAAD3/wgAEQAAAAAAAAD4/wgAEQAAAAAAAAD5/wgAEQAAAAAAAAD6/wgAEQAAAAAAAAD7/wgAEQAAAAAAAAD8/wgAEQAAAAAAAAD9/wgAEQAAAAAAAAD+/wgAEQAAAAAAAAD//wgAEQAAAAAAAAAAAAgAEQAAAAAAAAABAAgAEQAAAAAAAAACAAgAEQAAAAAAAAADAAgAEQAAAAAAAAAEAAgAEQAAAAAAAAAFAAgAEQAAAAAAAAAGAAgAEQAAAAAAAAAHAAgAEQAAAAAAAAAIAAgAEQAAAAAAAAAJAAgAEQAAAAAAAAAKAAgAEQAAAAAAAAALAAgAEQAAAAAAAAAMAAgAEQAAAAAAAAANAAgAEQAAAAAAAAAOAAgAEQAAAAAAAAAPAAgAEQAAAAAAAAA=")
 tile_set = ExtResource("5_e2s0e")
 script = ExtResource("4_fs0b5")
 
@@ -227,30 +284,33 @@ tile_set = ExtResource("5_e2s0e")
 script = ExtResource("4_fs0b5")
 number_of_scene = 4
 
-[node name="Arrow" type="AnimatedSprite2D" parent="."]
-position = Vector2(-15, 207)
+[node name="Tutorials" type="Node2D" parent="."]
+position = Vector2(4181, 193)
+
+[node name="Arrow" type="AnimatedSprite2D" parent="Tutorials"]
+position = Vector2(-4196, 14)
 sprite_frames = SubResource("SpriteFrames_sph85")
 frame_progress = 0.325184
 script = ExtResource("18_ma7h6")
 
-[node name="SignE" type="AnimatedSprite2D" parent="."]
-position = Vector2(71, 242)
+[node name="SignE" type="AnimatedSprite2D" parent="Tutorials"]
+position = Vector2(-4110, 49)
 sprite_frames = SubResource("SpriteFrames_gb15f")
 frame_progress = 0.950119
 script = ExtResource("18_ma7h6")
 
-[node name="SignQBin" type="AnimatedSprite2D" parent="."]
-position = Vector2(128, 245)
+[node name="SignQBin" type="AnimatedSprite2D" parent="Tutorials"]
+position = Vector2(-4053, 52)
 sprite_frames = SubResource("SpriteFrames_5mvff")
 script = ExtResource("18_ma7h6")
 
-[node name="SignQLadder" type="AnimatedSprite2D" parent="."]
-position = Vector2(329, 201)
+[node name="SignQLadder" type="AnimatedSprite2D" parent="Tutorials"]
+position = Vector2(-3852, 8)
 sprite_frames = SubResource("SpriteFrames_40n85")
 script = ExtResource("18_ma7h6")
 
-[node name="SignFBike" type="AnimatedSprite2D" parent="."]
-position = Vector2(1807, 245)
+[node name="SignFBike" type="AnimatedSprite2D" parent="Tutorials"]
+position = Vector2(-2374, 52)
 sprite_frames = SubResource("SpriteFrames_e2s0e")
 script = ExtResource("18_ma7h6")
 
@@ -261,104 +321,108 @@ position = Vector2(-16, 240)
 [node name="Trash11" parent="." instance=ExtResource("17_8cp6k")]
 z_index = 3
 position = Vector2(199, 250)
-trash_type = "bio_wood"
+trash_type = "Wood"
 
 [node name="Trash12" parent="." instance=ExtResource("17_8cp6k")]
 z_index = 3
 position = Vector2(266, 250)
-trash_type = "bio_wood"
+trash_type = "Wood"
 
 [node name="Trash13" parent="." instance=ExtResource("17_8cp6k")]
 z_index = 3
 position = Vector2(45, 250)
-trash_type = "bio_wood"
-
-[node name="Trash14" parent="." instance=ExtResource("17_8cp6k")]
-z_index = 3
-position = Vector2(94, 250)
-trash_type = "bio_other"
-trash_versions = 2
+trash_type = "Wood"
 
 [node name="Trash21" parent="." instance=ExtResource("17_8cp6k")]
 position = Vector2(535, 250)
-trash_type = "plastic"
+trash_type = "Plastic"
 trash_versions = 2
 
 [node name="Trash22" parent="." instance=ExtResource("17_8cp6k")]
 position = Vector2(630, 250)
-trash_type = "plastic"
+trash_type = "Plastic"
 trash_versions = 2
 
 [node name="Trash23" parent="." instance=ExtResource("17_8cp6k")]
 position = Vector2(233, 248)
-trash_type = "plastic"
+trash_type = "Plastic"
 trash_versions = 2
 
 [node name="Trash24" parent="." instance=ExtResource("17_8cp6k")]
 position = Vector2(726, 250)
-trash_type = "plastic"
+trash_type = "Plastic"
 trash_versions = 2
 
 [node name="Trash25" parent="." instance=ExtResource("17_8cp6k")]
 position = Vector2(790, 250)
-trash_type = "plastic"
+trash_type = "Plastic"
 trash_versions = 2
-
-[node name="Trash26" parent="." instance=ExtResource("17_8cp6k")]
-position = Vector2(839, 250)
-trash_type = "plastic"
-trash_versions = 2
-
-[node name="Trash31" parent="." instance=ExtResource("17_8cp6k")]
-position = Vector2(871, 250)
-trash_type = "plastic"
-trash_versions = 2
-
-[node name="Trash15" parent="." instance=ExtResource("17_8cp6k")]
-z_index = 3
-position = Vector2(898, 250)
-trash_type = "bio_wood"
-
-[node name="Trash16" parent="." instance=ExtResource("17_8cp6k")]
-z_index = 3
-position = Vector2(926, 249)
-trash_type = "bio_wood"
 
 [node name="Trash32" parent="." instance=ExtResource("17_8cp6k")]
 position = Vector2(963, 249)
-trash_type = "plastic"
+trash_type = "Metal"
 trash_versions = 2
 
 [node name="Trash33" parent="." instance=ExtResource("17_8cp6k")]
 position = Vector2(509, 250)
-trash_type = "plastic"
+trash_type = "Wood"
 trash_versions = 2
 
 [node name="Trash34" parent="." instance=ExtResource("17_8cp6k")]
 position = Vector2(997, 248)
-trash_type = "plastic_metal"
+trash_type = "Metal"
 
 [node name="Trash35" parent="." instance=ExtResource("17_8cp6k")]
 position = Vector2(1028, 248)
-trash_type = "plastic"
+trash_type = "Wood"
+
+[node name="Trash36" parent="." instance=ExtResource("17_8cp6k")]
+z_index = 3
+position = Vector2(926, 249)
+trash_type = "Wood"
+
+[node name="Trash37" parent="." instance=ExtResource("17_8cp6k")]
+z_index = 3
+position = Vector2(898, 250)
+trash_type = "Wood"
 
 [node name="Trash41" parent="." instance=ExtResource("17_8cp6k")]
 position = Vector2(1543, 250)
-trash_type = "plastic_metal"
+trash_type = "Metal"
 
 [node name="Trash42" parent="." instance=ExtResource("17_8cp6k")]
-position = Vector2(1608, 250)
-trash_type = "plastic"
+position = Vector2(1608, 249)
+trash_type = "Plastic"
 trash_versions = 2
 
 [node name="Trash43" parent="." instance=ExtResource("17_8cp6k")]
 position = Vector2(1688, 250)
-trash_type = "plastic"
+trash_type = "Plastic"
 trash_versions = 2
 
 [node name="Trash44" parent="." instance=ExtResource("17_8cp6k")]
 position = Vector2(1879, 250)
-trash_type = "plastic_metal"
+trash_type = "Metal"
+
+[node name="Trash45" parent="." instance=ExtResource("17_8cp6k")]
+position = Vector2(1477, 250)
+trash_type = "Metal"
+
+[node name="Trash51" parent="." instance=ExtResource("17_8cp6k")]
+z_index = 3
+position = Vector2(94, 250)
+trash_type = "Bio_other"
+trash_versions = 2
+
+[node name="Trash52" parent="." instance=ExtResource("17_8cp6k")]
+position = Vector2(871, 251)
+trash_type = "Bio_other"
+trash_versions = 2
+
+[node name="Trash53" parent="." instance=ExtResource("17_8cp6k")]
+position = Vector2(839, 250)
+trash_type = "Bio_other"
+trash_versions = 2
 
 [node name="InteractiveLadder" parent="." instance=ExtResource("18_8b871")]
 position = Vector2(370, 191)
@@ -377,61 +441,88 @@ position = Vector2(694, 242)
 position = Vector2(1849, 246)
 
 [node name="TrashBin1" parent="." instance=ExtResource("22_t70y2")]
-position = Vector2(309, 239)
+position = Vector2(309, 240)
 number_of_scene = 1
-bin_type = "biomull"
+bin_type = "BiomullLadder"
+accept_types = Array[String](["Woo"])
 capacity = 3
 
 [node name="TrashBin2" parent="." instance=ExtResource("22_t70y2")]
-position = Vector2(580, 239)
+position = Vector2(580, 240)
 number_of_scene = 2
-bin_type = "plastikmull"
+bin_type = "PlastikmullBackpack"
+accept_types = Array[String](["Pla"])
 capacity = 5
 
 [node name="TrashBin3_1" parent="." instance=ExtResource("22_t70y2")]
 position = Vector2(1067, 240)
 number_of_scene = 3
-bin_type = "plastikmull"
-capacity = 5
+bin_type = "PlastikmullBridge"
+accept_types = Array[String](["Met"])
+capacity = 2
 
 [node name="TrashBin3_2" parent="." instance=ExtResource("22_t70y2")]
 position = Vector2(1119, 240)
 number_of_scene = 3
-bin_type = "biomull"
-capacity = 2
+bin_type = "BiomullBridge"
+accept_types = Array[String](["Woo"])
 
 [node name="TrashBin4" parent="." instance=ExtResource("22_t70y2")]
-position = Vector2(1728, 239)
+position = Vector2(1728, 240)
 number_of_scene = 4
-bin_type = "plastikmull"
+bin_type = "PlastikmullBike"
+accept_types = Array[String](["Pla", "Met"])
+capacity = 5
 
-[node name="Rock Blockade" parent="." instance=ExtResource("23_8gny2")]
+[node name="TrashBin5" parent="." instance=ExtResource("22_t70y2")]
+position = Vector2(3225, 240)
+number_of_scene = 5
+bin_type = "BiomullFert"
+accept_types = Array[String](["Bio"])
+capacity = 6
+
+[node name="TrashBin6" parent="." instance=ExtResource("22_t70y2")]
+position = Vector2(3025, 235)
+number_of_scene = 6
+bin_type = "Glascontainer"
+accept_types = Array[String](["Gla"])
+capacity = 3
+
+[node name="TrashBin7" parent="." instance=ExtResource("22_t70y2")]
+position = Vector2(3300, 240)
+number_of_scene = 7
+bin_type = "PapiermullLetter"
+accept_types = Array[String](["Pap"])
+
+[node name="Obstacles" type="Node2D" parent="."]
+
+[node name="Rock Blockade" parent="Obstacles" instance=ExtResource("23_8gny2")]
 position = Vector2(421, 234)
 
-[node name="BackInvisibleWall" type="StaticBody2D" parent="."]
-position = Vector2(475, 191)
+[node name="BackInvisibleWall" type="StaticBody2D" parent="Obstacles"]
+position = Vector2(-175, 195)
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="BackInvisibleWall"]
-position = Vector2(-622, 33)
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Obstacles/BackInvisibleWall"]
 shape = SubResource("RectangleShape2D_03owx")
 
-[node name="BackInvisibleWall2" type="StaticBody2D" parent="."]
-position = Vector2(4078, 192)
+[node name="BackInvisibleWall2" type="StaticBody2D" parent="Obstacles"]
+position = Vector2(4181, 193)
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="BackInvisibleWall2"]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Obstacles/BackInvisibleWall2"]
+position = Vector2(30, 0)
 shape = SubResource("RectangleShape2D_03owx")
 
-[node name="BackInvisibleWall3" type="StaticBody2D" parent="."]
+[node name="BackInvisibleWall3" type="StaticBody2D" parent="Obstacles"]
 position = Vector2(4078, 192)
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="BackInvisibleWall3"]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Obstacles/BackInvisibleWall3"]
 position = Vector2(-3557, -125)
 shape = SubResource("RectangleShape2D_03owx")
 
-[node name="BackInvisibleWall4" type="StaticBody2D" parent="."]
+[node name="BackInvisibleWall4" type="StaticBody2D" parent="Obstacles"]
 position = Vector2(4078, 192)
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="BackInvisibleWall4"]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Obstacles/BackInvisibleWall4"]
 position = Vector2(-3768, -125)
 shape = SubResource("RectangleShape2D_03owx")
 
