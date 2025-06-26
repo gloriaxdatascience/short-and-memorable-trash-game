@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://5sxi8rrtolfc"
-path="res://.godot/imported/Biomull.png-0455c1bc770da9c8c90f3557c1e80b29.ctex"
+path="res://.godot/imported/biomull.png-d53f367bdae5b6747051148ee52110f8.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://art/images/Bins/Biomull.png"
-dest_files=["res://.godot/imported/Biomull.png-0455c1bc770da9c8c90f3557c1e80b29.ctex"]
+source_file="res://art/images/Bins/biomull.png"
+dest_files=["res://.godot/imported/biomull.png-d53f367bdae5b6747051148ee52110f8.ctex"]
 
 [params]
 
