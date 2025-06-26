@@ -3,7 +3,7 @@
 [ext_resource type="Texture2D" uid="uid://b0vhq1nm8avu" path="res://art/images/StoneBlockade.png" id="1_6r1ml"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_55vvm"]
-size = Vector2(64, 133)
+size = Vector2(56, 133)
 
 [node name="Node2D" type="StaticBody2D"]
 

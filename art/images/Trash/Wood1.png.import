@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c2rent54qpwe6"
-path="res://.godot/imported/BiomuFert.png-b620f735563953e5f5ae17b72ceb3ce0.ctex"
+uid="uid://gu6oumiqtuqx"
+path="res://.godot/imported/Wood1.png-1711071dfcec2f8472efeabad70cb254.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://art/images/Bins/BiomuFert.png"
-dest_files=["res://.godot/imported/BiomuFert.png-b620f735563953e5f5ae17b72ceb3ce0.ctex"]
+source_file="res://art/images/Trash/Wood1.png"
+dest_files=["res://.godot/imported/Wood1.png-1711071dfcec2f8472efeabad70cb254.ctex"]
 
 [params]
 

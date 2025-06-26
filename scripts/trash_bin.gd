@@ -6,6 +6,8 @@ const TRASH_POS_Y = 250
 
 @export var number_of_scene: int
 @export var bin_type = "default"
+# it's kind of hard to balance accepting 1 or 2 types of trash based on name, so just list them as an array, okay?
+@export var accept_types: Array[String]
 @export var throw_range := 100
 @export var capacity := 4
 var items: Array[Area2D] = []
@@ -22,7 +24,7 @@ var is_item_produced := false
 func _ready() -> void:
 	load_texture_by_type()
 	player_node = get_tree().root.get_node("Main/Player")
-	produced_item.visible = false
+	switch_hint()
 	#produced_item.set_deferred("monitoring", false)
 	
 func _process(delta: float) -> void:
@@ -37,6 +39,7 @@ func _process(delta: float) -> void:
 			produced_item.position = Vector2(0, -35)
 			is_item_produced = true
 			current_items = 0
+			switch_hint()
 			
 		
 
@@ -70,8 +73,18 @@ func _on_body_entered(body: Node2D) -> void:
 	if body.name == "Player":
 		player_in_range = true # Replace with function body.
 		Inventory.set_trash_bin(self)
+		if not is_item_produced:
+			switch_hint()
 
 func _on_body_exited(body: Node2D) -> void:
 	if body.name == "Player":
 		player_in_range = false # Replace with function body.
-		Inventory.set_trash_bin(null)
+		if Inventory.trash_bin == self:
+			Inventory.set_trash_bin(null)
+		if not is_item_produced:
+			switch_hint()
+		
+func switch_hint():
+	$HintCloud.visible = not $HintCloud.visible
+	if not is_item_produced:
+		$ProducedItem.visible = not $ProducedItem.visible

@@ -1,6 +1,6 @@
 extends CharacterBody2D
 const WALK_SPEED = 200
-const BIKE_SPEED = 450
+const BIKE_SPEED = 400
 const JUMP_VELOCITY = -200.0
 var trash_bin
 var ladder

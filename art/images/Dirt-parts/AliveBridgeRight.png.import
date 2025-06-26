@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://d36whoe7afm42"
-path="res://.godot/imported/BiomulLadder.png-b06089976fcc0a2a895fedaeac5fcd95.ctex"
+uid="uid://c7snaapyskrvo"
+path="res://.godot/imported/AliveBridgeRight.png-c0c922265b61f7d044301826eb03430f.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://art/images/Bins/BiomulLadder.png"
-dest_files=["res://.godot/imported/BiomulLadder.png-b06089976fcc0a2a895fedaeac5fcd95.ctex"]
+source_file="res://art/images/Dirt-parts/AliveBridgeRight.png"
+dest_files=["res://.godot/imported/AliveBridgeRight.png-c0c922265b61f7d044301826eb03430f.ctex"]
 
 [params]
 

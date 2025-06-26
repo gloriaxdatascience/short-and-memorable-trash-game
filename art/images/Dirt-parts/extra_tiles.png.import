@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://daspdmjc0wgsw"
-path="res://.godot/imported/plastic_metal1.png-051843e4c122069faa7f3e647709bdb4.ctex"
+uid="uid://bjuqgrqnqwylq"
+path="res://.godot/imported/extra_tiles.png-15a74dd748b1ce66234f64458c65a226.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://art/images/Trash/plastic_metal1.png"
-dest_files=["res://.godot/imported/plastic_metal1.png-051843e4c122069faa7f3e647709bdb4.ctex"]
+source_file="res://art/images/Dirt-parts/extra_tiles.png"
+dest_files=["res://.godot/imported/extra_tiles.png-15a74dd748b1ce66234f64458c65a226.ctex"]
 
 [params]
 

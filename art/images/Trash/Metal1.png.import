@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c7snaapyskrvo"
-path="res://.godot/imported/AliveBridgeRightt.png-0d812c0ac0c69b92da0eb370c25dfded.ctex"
+uid="uid://daspdmjc0wgsw"
+path="res://.godot/imported/Metal1.png-a434c8c66df3bad999d11b974e32758d.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://art/images/Dirt-parts/AliveBridgeRightt.png"
-dest_files=["res://.godot/imported/AliveBridgeRightt.png-0d812c0ac0c69b92da0eb370c25dfded.ctex"]
+source_file="res://art/images/Trash/Metal1.png"
+dest_files=["res://.godot/imported/Metal1.png-a434c8c66df3bad999d11b974e32758d.ctex"]
 
 [params]
 
