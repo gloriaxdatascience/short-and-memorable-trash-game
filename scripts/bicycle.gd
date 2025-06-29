@@ -5,12 +5,14 @@ var trash_bin
 var player_node
 var produced_item
 var player_in_range := false
+var road_obstacle
  
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	trash_bin = get_tree().root.get_node("Main/TrashBin4")
 	produced_item = get_tree().root.get_node("Main/TrashBin4/ProducedItem")
 	player_node = get_tree().root.get_node("Main/Player")
+	road_obstacle = get_tree().root.get_node("Main/Obstacles/BackInvisibleWallRoad")
 	is_broken = true
 	update_state()
 	
@@ -27,7 +29,10 @@ func _process(delta: float) -> void:
 		player_node.bike_node = self # Store reference to the bike 
 		player_node.enter_bike()
 		hide() # Hide the bike
-
+		
+		road_obstacle.get_node("CollisionShape2D").disabled = true
+		
+		
 
 
 

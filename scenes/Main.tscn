@@ -431,7 +431,7 @@ trash_type = "Plastic"
 trash_versions = 2
 
 [node name="Trash24" parent="." instance=ExtResource("17_8cp6k")]
-position = Vector2(2097, 248)
+position = Vector2(1763, 248)
 trash_type = "Plastic"
 trash_versions = 2
 
@@ -570,6 +570,13 @@ position = Vector2(4181, 193)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Obstacles/BackInvisibleWall2"]
 position = Vector2(30, 0)
+shape = SubResource("RectangleShape2D_03owx")
+
+[node name="BackInvisibleWallRoad" type="StaticBody2D" parent="Obstacles"]
+position = Vector2(1915, 200)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Obstacles/BackInvisibleWallRoad"]
+position = Vector2(-16, 0)
 shape = SubResource("RectangleShape2D_03owx")
 
 [node name="BackInvisibleWall3" type="StaticBody2D" parent="Obstacles"]
