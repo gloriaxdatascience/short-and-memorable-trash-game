@@ -121,7 +121,6 @@ size = Vector2(20, 124)
 
 [node name="MainMenu" parent="." instance=ExtResource("1_e2s0e")]
 layer = 2
-visible = false
 
 [node name="CreditsScene" parent="." instance=ExtResource("2_gsxep")]
 layer = 2

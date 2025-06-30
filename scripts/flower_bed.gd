@@ -27,14 +27,17 @@ func update_state():
 	if not is_broken:
 		$RightBed/Sprite2D.texture = load("res://art/images/Quests/FlowersAlive.png")
 		$LeftBed/Sprite2D.texture = load("res://art/images/Quests/FlowersAlive.png")
+		$Dialog/DesiredItem.texture = load("res://art/images/Quests/Vase.png")
 
+func switch_hint():
+	$Dialog.visible = not $Dialog.visible
 
 func _on_body_entered(body: Node2D) -> void:
 	if body == player_node:
 		player_in_range = true
-
-
+		switch_hint()
 
 func _on_body_exited(body: Node2D) -> void:
 	if body == player_node:
 		player_in_range = false
+		switch_hint()
