@@ -25,6 +25,7 @@ func _ready() -> void:
 	load_texture_by_type()
 	player_node = get_tree().root.get_node("Main/Player")
 	switch_hint()
+	$HintCloud.material = $HintCloud.material.duplicate()
 	#produced_item.set_deferred("monitoring", false)
 	
 func _process(delta: float) -> void:
