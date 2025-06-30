@@ -26,12 +26,19 @@ func _process(delta: float) -> void:
 func update_state():
 	if not is_broken:
 		$WrittenLetter.visible = true
+		switch_hint()
 
+func switch_hint():
+	$Dialog.visible = not $Dialog.visible
 
 func _on_body_entered(body: Node2D) -> void:
 	if  body == player_node:
 		player_in_range = true
+		if is_broken:
+			switch_hint()
 
 func _on_body_exited(body: Node2D) -> void:
 	if  body == player_node:
 		player_in_range = false
+		if is_broken:
+			switch_hint()

@@ -1,8 +1,9 @@
-[gd_scene load_steps=5 format=3 uid="uid://dbuie2tj775uh"]
+[gd_scene load_steps=6 format=3 uid="uid://dbuie2tj775uh"]
 
 [ext_resource type="Script" uid="uid://mkq2mco0tsc3" path="res://scripts/post_table.gd" id="1_gs3jq"]
 [ext_resource type="Texture2D" uid="uid://1oth3t8bdgob" path="res://art/images/Quests/WritingTable.png" id="1_h5pl0"]
 [ext_resource type="Texture2D" uid="uid://bmmgd2weheo5o" path="res://art/images/Quests/LetterSealed.png" id="3_pfyy4"]
+[ext_resource type="Texture2D" uid="uid://dfvhmm1w81wmv" path="res://art/images/Tutorial/ThoughtBubble.png" id="4_7u3k4"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_3jpg1"]
 size = Vector2(42, 37)
@@ -19,6 +20,17 @@ texture = ExtResource("1_h5pl0")
 
 [node name="WrittenLetter" type="Sprite2D" parent="."]
 position = Vector2(0, -18)
+texture = ExtResource("3_pfyy4")
+
+[node name="Dialog" type="Node2D" parent="."]
+visible = false
+position = Vector2(-17, -34)
+
+[node name="HintCloud" type="Sprite2D" parent="Dialog"]
+texture = ExtResource("4_7u3k4")
+
+[node name="DesiredItem" type="Sprite2D" parent="Dialog"]
+position = Vector2(-1, -6)
 texture = ExtResource("3_pfyy4")
 
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]
