@@ -550,7 +550,7 @@ trash_type = "Paper"
 trash_versions = 3
 
 [node name="Trash74" parent="." instance=ExtResource("17_8cp6k")]
-position = Vector2(2423, 250)
+position = Vector2(2424, 250)
 trash_type = "Paper"
 trash_versions = 3
 

@@ -51,7 +51,9 @@ func get_fill_ratio():
 	return clamp(float(current_items) / float(capacity), 0.0, 1.0)
 
 func update_fill_dependents():
-	emit_signal("fill_updated", get_fill_ratio(), number_of_scene, self)
+	var fill_ratio = get_fill_ratio()
+	emit_signal("fill_updated", fill_ratio, number_of_scene, self)
+	$HintCloud.material.set_shader_parameter("fill_progress", fill_ratio)
 
 ## function used when throwing items out of a bin
 func empty_out() -> void:
